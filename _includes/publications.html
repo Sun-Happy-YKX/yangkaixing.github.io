@@ -23,44 +23,20 @@
         {% if category == "HCI" %}Human-Computer Interaction{% else %}{{ category }} Generation{% endif %}
       </h2>
 
-      {% for publication in category_publications %}
-        <article class="publication-entry{% unless publication.image %} publication-entry--text{% endunless %}">
-          <div class="publication-visual">
-            <p class="publication-badge">
-              {{ publication.venue }}{% if publication.year %} {{ publication.year }}{% endif %}{% if publication.status %} · {{ publication.status }}{% endif %}
-            </p>
-            {% if publication.image %}
-              {% if publication.image contains "://" %}
-                {% assign image_src = publication.image %}
-              {% else %}
-                {% assign image_version = site.time | date: "%s" %}
-                {% assign image_src = publication.image | relative_url | append: "?v=" | append: image_version %}
-              {% endif %}
-              {% assign image_alt = publication.image_alt | default: publication.title %}
-              <div class="publication-figure">
-                <img src="{{ image_src }}" alt="{{ image_alt | escape }}" loading="lazy">
-              </div>
-            {% endif %}
-          </div>
-
-          <div class="publication-copy">
-            <h3 class="publication-title">{{ publication.title | escape }}</h3>
-            {% if publication.authors %}
-              <p class="publication-authors">{{ publication.authors }}</p>
-            {% endif %}
-            {% if publication.note %}
-              <p class="publication-note">{{ publication.note }}</p>
-            {% endif %}
-            {% if publication.paper_url or publication.project_url or publication.code_url %}
-              <div class="publication-links">
-                {% if publication.paper_url %}<a href="{{ publication.paper_url }}" target="_blank" rel="noopener">Paper</a>{% endif %}
-                {% if publication.project_url %}<a href="{{ publication.project_url }}" target="_blank" rel="noopener">Project Page</a>{% endif %}
-                {% if publication.code_url %}<a href="{{ publication.code_url }}" target="_blank" rel="noopener">Code</a>{% endif %}
-              </div>
-            {% endif %}
-          </div>
-        </article>
+      {% assign featured = category_publications | where_exp: "publication", "publication.other != true" %}
+      {% assign others = category_publications | where: "other", true %}
+      {% for publication in featured %}
+        {% include publication-entry.html publication=publication %}
       {% endfor %}
+
+      {% if others.size > 0 %}
+        <section class="publication-others" aria-labelledby="publications-{{ category_id }}-others">
+          <h3 class="publication-others-heading" id="publications-{{ category_id }}-others">Others</h3>
+          {% for publication in others %}
+            {% include publication-entry.html publication=publication %}
+          {% endfor %}
+        </section>
+      {% endif %}
     </section>
   {% endfor %}
 </div>

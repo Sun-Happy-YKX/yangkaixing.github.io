@@ -51,8 +51,20 @@
   project_url: "https://sun-happy-ykx.github.io/MEGADance/"
   code_url: "https://github.com/XulongT/MEGADance"
 
+- title: "CoheDancers: Enhancing Interactive Group Dance Generation through Music-Driven Coherence Decomposition"
+  category: "3D Avatar"
+  authors: "<strong>Kaixing Yang</strong>, Xulong Tang, Haoyu Wu, Biao Qin, Hongyan Liu, Jun He, Zhaoxin Fan"
+  venue: "ACM MM"
+  year: 2025
+  image: "/images/publications/CoheDancers-overview.webp"
+  image_alt: "CoheDancers method overview showing synchronization, naturalness, and fluidity in group dance generation"
+  paper_url: "https://doi.org/10.1145/3746027.3755267"
+  project_url: "https://sun-happy-ykx.github.io/CoheDancers/"
+  code_url: "https://github.com/XulongT/CoheDancers"
+
 - title: "MATHDance: Mamba-Transformer Architecture with Uniform Tokenization for High-Quality 3D Dance Generation"
   category: "3D Avatar"
+  other: true
   authors: "<strong>Kaixing Yang</strong>, Xulong Tang, Ziqiao Peng, Yuxuan Hu, Xiangyue Zhang, Puwei Wang, Hongyan Liu, Jun He, Zhaoxin Fan"
   venue: "ACM MM 2026 HUMA Workshop"
   status: "Best Paper Award"
@@ -60,13 +72,16 @@
 
 - title: "BiTDiff: Fine-Grained 3D Conducting Motion Generation via BiMamba-Transformer Diffusion"
   category: "3D Avatar"
+  other: true
   authors: "Tianzhi Jia, <strong>Kaixing Yang</strong>, Xiaole Yang, Xulong Tang, Ke Qiu, Shikui Wei, Yao Zhao"
   venue: "Neurocomputing"
   status: "Under Review"
   paper_url: "https://arxiv.org/abs/2604.04395"
+  repository_url: "https://github.com/jiatianzhi/CM-Data"
 
 - title: "TokenDance: Token-to-Token Music-to-Dance Generation with Bidirectional Mamba"
   category: "3D Avatar"
+  other: true
   authors: "Ziyue Yang, <strong>Kaixing Yang</strong>, Xulong Tang"
   venue: "CVPR Workshop"
   year: 2026
@@ -74,31 +89,29 @@
 
 - title: "PersonaGesture: Single-Reference Co-Speech Gesture Personalization for Unseen Speakers"
   category: "3D Avatar"
+  other: true
   authors: "Xiangyue Zhang, Yiyi Cai, Kunhang Li, <strong>Kaixing Yang</strong>, You Zhou, Zhengqing Li, Xuangeng Chu, Jiaxu Zhang, Haiyang Liu"
   venue: "arXiv"
   year: 2026
   paper_url: "https://arxiv.org/abs/2605.06064"
 
-- title: "CoheDancers: Interactive Group Dance Generation via Music-Driven Coherence Decomposition"
-  category: "3D Avatar"
-  authors: "<strong>Kaixing Yang</strong>, Xulong Tang, Haoyu Wu, Qinliang Xue, Biao Qin, Hongyan Liu, Zhaoxin Fan"
-  venue: "ACM MM"
-  year: 2025
-  paper_url: "https://arxiv.org/abs/2412.19123"
-
 - title: "CoDancers: Music-Driven Coherent Group Dance Generation with Choreographic Unit"
   category: "3D Avatar"
+  other: true
   authors: "<strong>Kaixing Yang</strong>, Xulong Tang, Ran Diao, Hongyan Liu, Jun He, Zhaoxin Fan"
   venue: "ICMR"
   year: 2024
   paper_url: "https://doi.org/10.1145/3652583.3657998"
+  code_url: "https://github.com/XulongT/CoDancers"
 
 - title: "BeatDance: A Beat-Based Model-Agnostic Contrastive Learning Framework for Music-Dance Retrieval"
   category: "3D Avatar"
+  other: true
   authors: "<strong>Kaixing Yang</strong>, Xukun Zhou, Xulong Tang, Ran Diao, Hongyan Liu, Jun He, Zhaoxin Fan"
   venue: "ICMR"
   year: 2024
   paper_url: "https://doi.org/10.1145/3652583.3658045"
+  code_url: "https://github.com/XulongT/BeatDance"
 
 - title: "OmniDance: Multimodal Driven Dance Video Generation with Large-scale Internet Data"
   category: "2D Avatar"
@@ -128,7 +141,7 @@
   venue: "SIGGRAPH Asia"
   year: 2026
   image: "/images/publications/CustomDance.png"
-  note: "<sup>*</sup> Project Leader & Co-First Author."
+  note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   paper_url: "https://arxiv.org/abs/2608.06722"
   project_url: "https://xulongt.github.io/customdance-project-page/"
   code_url: "https://github.com/XulongT/CustomDance"
@@ -139,13 +152,14 @@
   venue: "IEEE VR"
   year: 2027
   status: "Conditionally Accepted"
-  note: "<sup>*</sup> Co-First Author &amp; Project Leader."
+  note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   image: "/images/publications/InterCoach.webp"
 
 - title: "R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training"
   category: "HCI"
-  authors: "Xulong Tang, <strong>Kaixing Yang</strong>, Difan Jia, Baoming Zhang, Yuxiao Wang, Omeed E. Ashtiani, Ruiyu Mao, Chandramallika Basak, Xiaohu Guo, Balakrishnan Prabhakaran, Rawan Alghofaili"
+  authors: "Xulong Tang, <strong>Kaixing Yang<sup>*</sup></strong>, Difan Jia, Baoming Zhang, Yuxiao Wang, Omeed E. Ashtiani, Ruiyu Mao, Chandramallika Basak, Xiaohu Guo, Balakrishnan Prabhakaran, Rawan Alghofaili"
   venue: "TVCG"
   status: "Under Review"
+  note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   image: "/images/publications/R3Coach-overview.webp"
   image_alt: "R3Coach system overview showing reconstruction, movement recommendation, and responsive guidance in XR fitness training"
