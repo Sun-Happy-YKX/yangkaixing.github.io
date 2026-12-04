@@ -3,90 +3,151 @@
    ========================================================================== */
 
 .publications-section {
-  display: grid;
-  gap: 1.65rem;
   margin-top: 0.75rem;
 
-  @media (min-width: 52rem) {
+  .publication-tabs {
+    display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.25rem;
+    gap: 0.35rem;
+    padding: 0.3rem;
+    border: 1px solid #dbe5f1;
+    border-radius: 0.65rem;
+    background: #f1f5fa;
   }
 
-  .paper-group {
+  .publication-tabs[hidden],
+  .publication-panel[hidden] {
+    display: none;
+  }
+
+  .publication-tab {
     min-width: 0;
+    min-height: 2.8rem;
+    padding: 0.45rem 0.3rem;
+    border: 1px solid transparent;
+    border-radius: 0.4rem;
+    background: transparent;
+    color: #384b69;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.2;
   }
 
-  .paper-group-title {
-    margin: 0;
-    padding: 0 0 0.55rem;
-    border-bottom: 2px solid #29578d;
-    color: $darker-gray;
-    font-size: 1.2rem;
+  .publication-tab-qualifier {
+    font-weight: 500;
   }
 
-  .paper-group-qualifier {
-    font-weight: 400;
+  .publication-tab:hover {
+    background: #e4edf8;
+    color: #173b75;
   }
 
-  .paper-box {
-    padding: 0.95rem 0;
-    border-bottom: 1px solid $border-color;
-    overflow-wrap: anywhere;
+  .publication-tab[aria-selected="true"] {
+    border-color: #173b75;
+    background: #173b75;
+    color: #fff;
+    box-shadow: 0 1px 3px rgba(17, 44, 85, 0.16);
   }
 
-  .paper-thumb {
+  .publication-tab:focus-visible,
+  .publication-panel:focus-visible {
+    outline: 2px solid #3569b0;
+    outline-offset: 2px;
+  }
+
+  .publication-panel {
+    margin-top: 0.65rem;
+  }
+
+  .publication-entry {
+    display: grid;
+    gap: 0.65rem;
+    padding: 1.15rem 0;
+    border-bottom: 1px solid #e1e8f1;
+  }
+
+  @media (min-width: 40rem) {
+    .publication-tab {
+      font-size: 1.05rem;
+    }
+
+    .publication-entry {
+      grid-template-columns: minmax(0, 36%) minmax(0, 1fr);
+      gap: 1.35rem;
+      align-items: start;
+    }
+  }
+
+  .publication-badge {
+    display: inline-block;
+    margin: 0 0 0.4rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    background: #173b75;
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  .publication-entry--text .publication-badge {
+    margin-bottom: 0;
+  }
+
+  .publication-figure {
+    display: grid;
+    max-width: 400px;
     aspect-ratio: 16 / 9;
-    margin: 0 0 0.7rem;
     overflow: hidden;
-    border: 1px solid $border-color;
-    border-radius: 8px;
-    background: #f4f7fb;
+    border: 1px solid #e1e8f1;
+    border-radius: 0.55rem;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(23, 59, 117, 0.14);
   }
 
-  .paper-thumb img {
+  .publication-figure img {
     display: block;
     width: 100%;
     height: 100%;
+    min-height: 0;
     object-fit: contain;
   }
 
-  .paper-box-venue {
-    margin: 0 0 0.25rem;
-    color: #204e83;
-    font-size: 0.875rem;
-    font-weight: 700;
-    line-height: 1.4;
+  .publication-copy {
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
 
-  .paper-box-status {
-    color: $darker-gray;
-  }
-
-  .paper-box-title {
-    margin: 0 0 0.25rem;
-    color: $darker-gray;
-    font-size: 1rem;
+  .publication-title {
+    margin: 0 0 0.4rem;
+    color: #1e4b88;
+    font-size: 1.15rem;
     line-height: 1.35;
   }
 
-  .paper-box-authors,
-  .paper-box-note {
+  .publication-authors,
+  .publication-note {
     margin: 0.3rem 0 0;
     color: $darker-gray;
-    font-size: 0.875rem;
-    line-height: 1.4;
+    font-size: 0.95rem;
+    line-height: 1.45;
   }
 
-  .paper-box-note {
+  .publication-note {
     font-style: italic;
   }
 
-  .paper-box-links {
+  .publication-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.25rem 0.75rem;
+    gap: 0.25rem 0.8rem;
     margin-top: 0.5rem;
-    font-size: 0.875rem;
+    font-size: 0.9rem;
+  }
+
+  .publication-links a {
+    color: #1e4b88;
   }
 }
 
@@ -99,7 +160,8 @@
     margin-top: 0.35rem;
   }
 
-  time {
+  time,
+  .news-date {
     display: inline-block;
     margin-right: 0.5rem;
     color: $darker-gray;

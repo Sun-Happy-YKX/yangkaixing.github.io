@@ -1,55 +1,65 @@
 {% assign publications = include.publications | default: site.data.publications %}
 {% assign categories = "3D Avatar|2D Avatar|HCI" | split: "|" %}
 
-<div class="publications-section">
+<div class="publications-section" data-publication-tabs>
+  <div class="publication-tabs" role="tablist" aria-label="Publication categories" hidden>
+    {% for category in categories %}
+      {% assign category_id = category | slugify %}
+      <button class="publication-tab" type="button" role="tab" id="publication-tab-{{ category_id }}" aria-controls="publications-{{ category_id }}" aria-selected="false" tabindex="-1">
+        {% if category == "HCI" %}
+          Avatar Interaction
+        {% else %}
+          {{ category }} <span class="publication-tab-qualifier">Generation</span>
+        {% endif %}
+      </button>
+    {% endfor %}
+  </div>
+
   {% for category in categories %}
     {% assign category_publications = publications | where: "category", category %}
-    {% if category_publications.size > 0 %}
-      <section class="paper-group" aria-labelledby="publications-{{ category | slugify }}">
-        <h2 class="paper-group-title" id="publications-{{ category | slugify }}">
-          {% if category == "HCI" %}
-            Avatar Interaction
-          {% else %}
-            {{ category }} <span class="paper-group-qualifier">Generation</span>
-          {% endif %}
-        </h2>
+    {% assign category_id = category | slugify %}
+    <section class="publication-panel" id="publications-{{ category_id }}">
+      <h2 class="publication-panel-heading">
+        {% if category == "HCI" %}Avatar Interaction{% else %}{{ category }} Generation{% endif %}
+      </h2>
 
-        {% for publication in category_publications %}
-          <article class="paper-box">
+      {% for publication in category_publications %}
+        <article class="publication-entry{% unless publication.image %} publication-entry--text{% endunless %}">
+          <div class="publication-visual">
+            <p class="publication-badge">
+              {{ publication.venue }}{% if publication.year %} {{ publication.year }}{% endif %}{% if publication.status %} · {{ publication.status }}{% endif %}
+            </p>
             {% if publication.image %}
               {% assign image_src = publication.image | relative_url %}
               {% if publication.image contains "://" %}
                 {% assign image_src = publication.image %}
               {% endif %}
               {% assign image_alt = publication.image_alt | default: publication.title %}
-              <div class="paper-thumb">
+              <div class="publication-figure">
                 <img src="{{ image_src }}" alt="{{ image_alt | escape }}" loading="lazy">
               </div>
             {% endif %}
+          </div>
 
-            <p class="paper-box-venue">
-              {{ publication.venue }}{% if publication.year %} {{ publication.year }}{% endif %}
-              {% if publication.status %}<span class="paper-box-status"> · {{ publication.status }}</span>{% endif %}
-            </p>
-            <h3 class="paper-box-title">{{ publication.title | escape }}</h3>
-
+          <div class="publication-copy">
+            <h3 class="publication-title">{{ publication.title | escape }}</h3>
             {% if publication.authors %}
-              <p class="paper-box-authors">{{ publication.authors }}</p>
+              <p class="publication-authors">{{ publication.authors }}</p>
             {% endif %}
             {% if publication.note %}
-              <p class="paper-box-note">{{ publication.note }}</p>
+              <p class="publication-note">{{ publication.note }}</p>
             {% endif %}
-
             {% if publication.paper_url or publication.project_url or publication.code_url %}
-              <div class="paper-box-links">
+              <div class="publication-links">
                 {% if publication.paper_url %}<a href="{{ publication.paper_url }}" target="_blank" rel="noopener">Paper</a>{% endif %}
                 {% if publication.project_url %}<a href="{{ publication.project_url }}" target="_blank" rel="noopener">Project Page</a>{% endif %}
                 {% if publication.code_url %}<a href="{{ publication.code_url }}" target="_blank" rel="noopener">Code</a>{% endif %}
               </div>
             {% endif %}
-          </article>
-        {% endfor %}
-      </section>
-    {% endif %}
+          </div>
+        </article>
+      {% endfor %}
+    </section>
   {% endfor %}
 </div>
+<script src="{{ '/assets/js/publication-tabs.js' | relative_url }}" defer></script>
