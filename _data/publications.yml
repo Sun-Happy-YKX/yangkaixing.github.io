@@ -74,7 +74,7 @@
   showcase: "megadance"
   showcase_caption:
     icon: "music"
-    text: "Genre control · 4 dances, 1 Chinese-style track"
+    text: "Genre control · 4 dances from 1 Chinese-style track"
   paper_url: "https://proceedings.neurips.cc/paper_files/paper/2025/file/102bd3c1076dfe98043b19340ac44e08-Paper-Conference.pdf"
   project_url: "https://sun-happy-ykx.github.io/MEGADance/"
   code_url: "https://github.com/XulongT/MEGADance"
