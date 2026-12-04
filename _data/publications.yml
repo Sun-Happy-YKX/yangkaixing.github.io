@@ -28,7 +28,8 @@
   authors: "Xiangyue Zhang, Jianfang Li, Jiaxu Zhang, <strong>Kaixing Yang</strong>, Steven Hoi"
   venue: "ECCV"
   year: 2026
-  image: "/images/publications/StreamTalk.png"
+  image: "/assets/publication-videos/streamtalk.webp"
+  image_alt: "Official gesture generation comparison of Ground Truth, StreamTalk, SemTalk, and GestureLSM"
   showcase: "streamtalk"
   demo_url: "https://www.youtube.com/watch?v=tKV3lWD6MDI&t=12s"
   paper_url: "https://arxiv.org/abs/2608.01643"
@@ -140,8 +141,9 @@
   venue: "ICMR"
   year: 2024
   status: "Oral"
-  image: "/images/publications/ICMR 2024 1.png"
-  image_alt: "BeatDance Figure 2 overview showing the InfoExtractor, Beat Blender, and Hubness Reducer for music-dance retrieval"
+  image: "/assets/publication-videos/beatdance.webp"
+  image_alt: "BeatDance shows the three highest-ranked dances for a music query in each of two examples"
+  showcase: "beatdance"
   demo_url: "https://www.youtube.com/watch?v=xAIB5ucYiuI"
   paper_url: "https://doi.org/10.1145/3652583.3658045"
   code_url: "https://github.com/XulongT/BeatDance"
