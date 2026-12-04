@@ -6,11 +6,7 @@
     {% for category in categories %}
       {% assign category_id = category | slugify %}
       <button class="publication-tab" type="button" role="tab" id="publication-tab-{{ category_id }}" aria-controls="publications-{{ category_id }}" aria-selected="false" tabindex="-1">
-        {% if category == "HCI" %}
-          Human-Computer Interaction
-        {% else %}
-          {{ category }} Generation
-        {% endif %}
+        {{ category | replace: "HCI", "Interactive Avatar" }}
       </button>
     {% endfor %}
   </div>
@@ -20,7 +16,7 @@
     {% assign category_id = category | slugify %}
     <section class="publication-panel" id="publications-{{ category_id }}">
       <h2 class="publication-panel-heading">
-        {% if category == "HCI" %}Human-Computer Interaction{% else %}{{ category }} Generation{% endif %}
+        {{ category | replace: "HCI", "Interactive Avatar" }}
       </h2>
 
       {% assign featured = category_publications | where_exp: "publication", "publication.other != true" %}
