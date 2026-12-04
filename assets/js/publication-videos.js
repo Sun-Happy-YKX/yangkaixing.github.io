@@ -1,9 +1,7 @@
 (() => {
   const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const updateLabel = (button, label) => {
-    button.setAttribute('aria-label', label);
-    button.title = label;
-  };
+  const playbackThreshold = 0.15;
+  const loadTimeoutMs = 8000;
 
   const previews = Array.from(document.querySelectorAll('.publication-showcase'), (video) => {
     const figure = video.closest('.publication-figure');
@@ -11,24 +9,81 @@
     let onscreen = false;
     let manualPlayback = false;
     let userPaused = false;
-    const stopLoading = () => delete figure.dataset.showcaseLoading;
+    let awaitingManualRetry = false;
+    let retried = false;
+    let loadTimer;
 
-    const play = () => {
-      if (video.readyState < HTMLMediaElement.HAVE_FUTURE_DATA) {
-        figure.dataset.showcaseLoading = '';
-      }
+    const canPlayHere = () => onscreen && !document.hidden;
+    const wantsPlayback = () => canPlayHere() && !userPaused &&
+      (!motionPreference.matches || manualPlayback);
+
+    const setPlaying = (playing) => {
+      figure.toggleAttribute('data-showcase-playing', playing);
+      const label = playing ? 'Pause showcase' : 'Play showcase';
+      playButton.setAttribute('aria-label', label);
+      playButton.title = label;
+    };
+
+    const stopLoading = () => {
+      clearTimeout(loadTimer);
+      loadTimer = undefined;
+      delete figure.dataset.showcaseLoading;
+    };
+
+    const preload = () => {
       if (!video.hasAttribute('src')) {
+        video.preload = 'metadata';
         video.src = video.dataset.source;
       }
-      video.play().catch(() => {
-        stopLoading();
-        playButton.hidden = false;
+    };
+
+    const resetVideo = () => {
+      delete figure.dataset.showcaseReady;
+      video.load();
+    };
+
+    const showRetryButton = () => {
+      awaitingManualRetry = true;
+      stopLoading();
+      video.pause();
+      setPlaying(false);
+    };
+
+    const recoverPlayback = () => {
+      stopLoading();
+      if (!wantsPlayback() || awaitingManualRetry) return;
+      if (retried) {
+        showRetryButton();
+        return;
+      }
+      retried = true;
+      resetVideo();
+      play();
+    };
+
+    const startLoading = () => {
+      if (loadTimer !== undefined) return;
+      figure.dataset.showcaseLoading = '';
+      loadTimer = setTimeout(recoverPlayback, loadTimeoutMs);
+    };
+
+    const play = () => {
+      preload();
+      if (video.error) {
+        recoverPlayback();
+        return;
+      }
+      if (video.readyState < HTMLMediaElement.HAVE_FUTURE_DATA) startLoading();
+      if (!video.paused) return;
+      video.play().catch((error) => {
+        if (error.name !== 'AbortError' && !video.error && wantsPlayback()) {
+          showRetryButton();
+        }
       });
     };
 
     const updatePlayback = () => {
-      if (onscreen && !document.hidden && !userPaused &&
-          (!motionPreference.matches || manualPlayback)) {
+      if (wantsPlayback() && !awaitingManualRetry) {
         play();
       } else {
         video.pause();
@@ -36,14 +91,17 @@
       }
     };
 
-    playButton.hidden = !motionPreference.matches;
+    playButton.hidden = false;
     playButton.addEventListener('click', () => {
-      userPaused = !video.paused;
+      userPaused = !video.paused && !awaitingManualRetry;
       manualPlayback = !userPaused;
-      if (userPaused) {
-        video.pause();
-      } else {
+      if (!userPaused) {
+        if (awaitingManualRetry) resetVideo();
+        awaitingManualRetry = false;
+        retried = false;
         play();
+      } else {
+        updatePlayback();
       }
     });
 
@@ -53,37 +111,56 @@
 
     video.addEventListener('playing', () => {
       stopLoading();
+      if (!wantsPlayback() || awaitingManualRetry) {
+        video.pause();
+        return;
+      }
       figure.dataset.showcaseReady = '';
-      figure.dataset.showcasePlaying = '';
-      playButton.hidden = false;
-      updateLabel(playButton, 'Pause showcase');
-      if (!onscreen || document.hidden) video.pause();
+      setPlaying(true);
     });
 
     video.addEventListener('pause', () => {
+      if (!video.paused) return;
       stopLoading();
-      delete figure.dataset.showcasePlaying;
-      updateLabel(playButton, 'Play showcase');
+      setPlaying(false);
     });
 
     video.addEventListener('error', () => {
-      stopLoading();
       delete figure.dataset.showcaseReady;
-      delete figure.dataset.showcasePlaying;
-      playButton.hidden = true;
+      setPlaying(false);
+      recoverPlayback();
     });
 
     video.addEventListener('waiting', () => {
-      if (!video.paused && onscreen && !document.hidden) {
-        figure.dataset.showcaseLoading = '';
-      }
+      if (!video.paused && wantsPlayback()) startLoading();
     });
+
+    const refreshVisibility = () => {
+      // A restored page can retain intersection entries from before it was hidden.
+      const bounds = video.getBoundingClientRect();
+      const visibleWidth = Math.max(0, Math.min(bounds.right, innerWidth) - Math.max(bounds.left, 0));
+      const visibleHeight = Math.max(0, Math.min(bounds.bottom, innerHeight) - Math.max(bounds.top, 0));
+      const area = bounds.width * bounds.height;
+      onscreen = area > 0 && visibleWidth * visibleHeight / area >= playbackThreshold;
+    };
 
     return {
       video,
+      updateVisibility() {
+        refreshVisibility();
+        updatePlayback();
+      },
       updatePlayback,
-      setVisible(visible) {
-        onscreen = visible;
+      preloadIfAllowed() {
+        if (!motionPreference.matches) preload();
+      },
+      resume() {
+        refreshVisibility();
+        if (wantsPlayback()) {
+          retried = false;
+          if (awaitingManualRetry) resetVideo();
+          awaitingManualRetry = false;
+        }
         updatePlayback();
       },
     };
@@ -91,19 +168,43 @@
 
   if (!previews.length) return;
 
-  const updateAll = () => previews.forEach((preview) => preview.updatePlayback());
-
   if ('IntersectionObserver' in window) {
     const previewByVideo = new Map(previews.map((preview) => [preview.video, preview]));
-    const observer = new IntersectionObserver((entries) => {
+    const visibilityObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => previewByVideo.get(entry.target).updateVisibility());
+    }, { threshold: playbackThreshold });
+    const preloadObserver = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
-        previewByVideo.get(entry.target).setVisible(entry.intersectionRatio >= 0.15);
+        if (entry.isIntersecting) previewByVideo.get(entry.target).preloadIfAllowed();
       });
-    }, { threshold: 0.15 });
-    previews.forEach((preview) => observer.observe(preview.video));
-    motionPreference.addEventListener('change', updateAll);
-    document.addEventListener('visibilitychange', updateAll);
+    }, { rootMargin: '300px 0px' });
+    previews.forEach(({ video }) => {
+      visibilityObserver.observe(video);
+      preloadObserver.observe(video);
+    });
   } else {
-    previews.forEach((preview) => preview.setVisible(true));
+    window.addEventListener('scroll', () => previews.forEach((preview) => preview.updateVisibility()), { passive: true });
+    window.addEventListener('resize', () => previews.forEach((preview) => preview.updateVisibility()));
   }
+
+  // Recheck geometry after the browser restores the active tab or page.
+  let resumeFrame;
+  const resumeVisiblePreviews = () => {
+    if (document.hidden || resumeFrame !== undefined) return;
+    resumeFrame = requestAnimationFrame(() => {
+      resumeFrame = undefined;
+      if (!document.hidden) previews.forEach((preview) => preview.resume());
+    });
+  };
+  window.addEventListener('focus', resumeVisiblePreviews);
+  window.addEventListener('pageshow', resumeVisiblePreviews);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      previews.forEach((preview) => preview.updatePlayback());
+    } else {
+      resumeVisiblePreviews();
+    }
+  });
+  motionPreference.addEventListener('change', resumeVisiblePreviews);
+  resumeVisiblePreviews();
 })();
