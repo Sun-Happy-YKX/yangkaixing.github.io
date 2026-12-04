@@ -41,10 +41,13 @@
               <span class="publication-video-loading" aria-hidden="true"></span>
             {% endif %}
           </div>
-          {% if publication.showcase_music_caption %}
-            <p class="publication-music-caption">
-              <span class="publication-music-note" aria-hidden="true">♪</span>
-              <span>{{ publication.showcase_music_caption | escape }}</span>
+          {% assign showcase_caption = publication.showcase_music_caption | default: publication.showcase_caption %}
+          {% if showcase_caption %}
+            <p class="publication-showcase-caption">
+              {% if publication.showcase_music_caption %}
+                <span class="publication-music-note" aria-hidden="true">♪</span>
+              {% endif %}
+              <span>{{ showcase_caption | escape }}</span>
             </p>
           {% endif %}
         </div>

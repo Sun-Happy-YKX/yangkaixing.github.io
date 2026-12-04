@@ -122,6 +122,7 @@
   venue: "SIGGRAPH"
   year: 2026
   showcase: "mace-dance"
+  showcase_caption: "Music-driven dance across diverse genres"
   paper_url: "https://arxiv.org/abs/2512.18181"
   project_url: "https://sun-happy-ykx.github.io/MACE-Dance/"
   code_url: "https://github.com/AMAP-ML/MACE-Dance"
