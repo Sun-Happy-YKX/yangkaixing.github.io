@@ -105,16 +105,6 @@
   paper_url: "https://doi.org/10.1145/3652583.3657998"
   code_url: "https://github.com/XulongT/CoDancers"
 
-- title: "BeatDance: A Beat-Based Model-Agnostic Contrastive Learning Framework for Music-Dance Retrieval"
-  category: "3D Avatar"
-  other: true
-  authors: "<strong>Kaixing Yang</strong>, Xukun Zhou, Xulong Tang, Ran Diao, Hongyan Liu, Jun He, Zhaoxin Fan"
-  venue: "ICMR"
-  year: 2024
-  status: "Oral"
-  paper_url: "https://doi.org/10.1145/3652583.3658045"
-  code_url: "https://github.com/XulongT/BeatDance"
-
 - title: "OmniDance: Multimodal Driven Dance Video Generation with Large-scale Internet Data"
   category: "2D Avatar"
   authors: "<strong>Kaixing Yang</strong>, Jiashu Zhu, Xulong Tang, Ziqiao Peng, Xiangyue Zhang, Chubin Chen, Puwei Wang, Jiahong Wu, Xiangxiang Chu, Hongyan Liu, Jun He"
@@ -136,6 +126,16 @@
   paper_url: "https://arxiv.org/abs/2512.18181"
   project_url: "https://sun-happy-ykx.github.io/MACE-Dance/"
   code_url: "https://github.com/AMAP-ML/MACE-Dance"
+
+- title: "BeatDance: A Beat-Based Model-Agnostic Contrastive Learning Framework for Music-Dance Retrieval"
+  category: "2D Avatar"
+  other: true
+  authors: "<strong>Kaixing Yang</strong>, Xukun Zhou, Xulong Tang, Ran Diao, Hongyan Liu, Jun He, Zhaoxin Fan"
+  venue: "ICMR"
+  year: 2024
+  status: "Oral"
+  paper_url: "https://doi.org/10.1145/3652583.3658045"
+  code_url: "https://github.com/XulongT/BeatDance"
 
 - title: "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control"
   category: "HCI"
