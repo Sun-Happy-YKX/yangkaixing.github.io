@@ -103,6 +103,17 @@
     margin-top: 0.2rem;
   }
 
+  .publication-other--compact {
+    .publication-title,
+    .publication-links {
+      display: inline;
+    }
+
+    .publication-links > * {
+      margin-inline-start: 0.65rem;
+    }
+  }
+
   .publication-other-venue {
     color: #384b69;
     font-weight: 600;

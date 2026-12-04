@@ -53,11 +53,11 @@
 
 - title: "CoheDancers: Enhancing Interactive Group Dance Generation through Music-Driven Coherence Decomposition"
   category: "3D Avatar"
+  other: true
+  short_title: "CoheDancers"
   authors: "<strong>Kaixing Yang</strong>, Xulong Tang, Haoyu Wu, Biao Qin, Hongyan Liu, Jun He, Zhaoxin Fan"
   venue: "ACM MM"
   year: 2025
-  image: "/images/publications/CoheDancers-Fig2.webp"
-  image_alt: "CoheDancers Figure 2 overview showing the music-to-dance and dance-to-music generation blocks and their training strategies"
   paper_url: "https://doi.org/10.1145/3746027.3755267"
   project_url: "https://sun-happy-ykx.github.io/CoheDancers/"
   code_url: "https://github.com/XulongT/CoheDancers"
