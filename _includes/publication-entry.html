@@ -1,16 +1,13 @@
 {% assign publication = include.publication %}
 {% capture venue %}{{ publication.venue }}{% if publication.year %} {{ publication.year }}{% endif %}{% if publication.status %} · {{ publication.status }}{% endif %}{% endcapture %}
 
-{% assign compact_other = false %}
-{% if publication.other and publication.short_title %}{% assign compact_other = true %}{% endif %}
 {% if publication.other %}
-  {% assign display_title = publication.short_title | default: publication.title %}
-  <li class="publication-other{% if compact_other %} publication-other--compact{% endif %}">
+  <li class="publication-other">
     <h4 class="publication-title">
       {% if publication.paper_url %}
-        <a href="{{ publication.paper_url }}" target="_blank" rel="noopener"{% if compact_other %} aria-label="{{ publication.title | escape }}"{% endif %}>{{ display_title | escape }}</a>
+        <a href="{{ publication.paper_url }}" target="_blank" rel="noopener">{{ publication.title | escape }}</a>
       {% else %}
-        {{ display_title | escape }}
+        {{ publication.title | escape }}
       {% endif %}
     </h4>
 {% else %}
@@ -37,10 +34,10 @@
       <h3 class="publication-title">{{ publication.title | escape }}</h3>
 {% endif %}
 
-  {% if publication.authors and compact_other == false %}
+  {% if publication.authors %}
     <p class="publication-authors">{{ publication.authors }}</p>
   {% endif %}
-  {% if publication.note and compact_other == false %}
+  {% if publication.note %}
     <p class="publication-note">{{ publication.note }}</p>
   {% endif %}
 
