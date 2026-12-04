@@ -32,9 +32,11 @@
       {% if others.size > 0 %}
         <section class="publication-others" aria-labelledby="publications-{{ category_id }}-others">
           <h3 class="publication-others-heading" id="publications-{{ category_id }}-others">Others</h3>
-          {% for publication in others %}
-            {% include publication-entry.html publication=publication %}
-          {% endfor %}
+          <ul class="publication-others-list">
+            {% for publication in others %}
+              {% include publication-entry.html publication=publication %}
+            {% endfor %}
+          </ul>
         </section>
       {% endif %}
     </section>

@@ -1,40 +1,59 @@
 {% assign publication = include.publication %}
-{% assign heading = "h3" %}
-{% if publication.other %}{% assign heading = "h4" %}{% endif %}
-<article class="publication-entry{% unless publication.image %} publication-entry--text{% endunless %}">
-  <div class="publication-visual">
-    <p class="publication-badge">
-      {{ publication.venue }}{% if publication.year %} {{ publication.year }}{% endif %}{% if publication.status %} · {{ publication.status }}{% endif %}
-    </p>
-    {% if publication.image %}
-      {% if publication.image contains "://" %}
-        {% assign image_src = publication.image %}
-      {% else %}
-        {% assign image_version = site.time | date: "%s" %}
-        {% assign image_src = publication.image | relative_url | append: "?v=" | append: image_version %}
-      {% endif %}
-      {% assign image_alt = publication.image_alt | default: publication.title %}
-      <div class="publication-figure">
-        <img src="{{ image_src }}" alt="{{ image_alt | escape }}" loading="lazy">
-      </div>
-    {% endif %}
-  </div>
+{% capture venue %}{{ publication.venue }}{% if publication.year %} {{ publication.year }}{% endif %}{% if publication.status %} · {{ publication.status }}{% endif %}{% endcapture %}
 
-  <div class="publication-copy">
-    <{{ heading }} class="publication-title">{{ publication.title | escape }}</{{ heading }}>
-    {% if publication.authors %}
-      <p class="publication-authors">{{ publication.authors }}</p>
-    {% endif %}
-    {% if publication.note %}
-      <p class="publication-note">{{ publication.note }}</p>
-    {% endif %}
-    {% if publication.paper_url or publication.project_url or publication.code_url or publication.repository_url %}
-      <div class="publication-links">
-        {% if publication.paper_url %}<a href="{{ publication.paper_url }}" target="_blank" rel="noopener">Paper</a>{% endif %}
-        {% if publication.project_url %}<a href="{{ publication.project_url }}" target="_blank" rel="noopener">Project Page</a>{% endif %}
-        {% if publication.code_url %}<a href="{{ publication.code_url }}" target="_blank" rel="noopener">Code</a>{% endif %}
-        {% if publication.repository_url %}<a href="{{ publication.repository_url }}" target="_blank" rel="noopener">Repository</a>{% endif %}
-      </div>
-    {% endif %}
-  </div>
-</article>
+{% if publication.other %}
+  <li class="publication-other">
+    <h4 class="publication-title">
+      {% if publication.paper_url %}
+        <a href="{{ publication.paper_url }}" target="_blank" rel="noopener">{{ publication.title | escape }}</a>
+      {% else %}
+        {{ publication.title | escape }}
+      {% endif %}
+    </h4>
+{% else %}
+  <article class="publication-entry{% unless publication.image %} publication-entry--text{% endunless %}">
+    <div class="publication-visual">
+      <p class="publication-badge">{{ venue }}</p>
+      {% if publication.image %}
+        {% if publication.image contains "://" %}
+          {% assign image_src = publication.image %}
+        {% else %}
+          {% assign image_version = site.time | date: "%s" %}
+          {% assign image_src = publication.image | relative_url | append: "?v=" | append: image_version %}
+        {% endif %}
+        {% assign image_alt = publication.image_alt | default: publication.title %}
+        <div class="publication-figure">
+          <img src="{{ image_src }}" alt="{{ image_alt | escape }}" loading="lazy">
+        </div>
+      {% endif %}
+    </div>
+
+    <div class="publication-copy">
+      <h3 class="publication-title">{{ publication.title | escape }}</h3>
+{% endif %}
+
+  {% if publication.authors %}
+    <p class="publication-authors">{{ publication.authors }}</p>
+  {% endif %}
+  {% if publication.note %}
+    <p class="publication-note">{{ publication.note }}</p>
+  {% endif %}
+
+  {% assign paper_link = publication.paper_url %}
+  {% if publication.other %}{% assign paper_link = nil %}{% endif %}
+  {% if publication.other or paper_link or publication.project_url or publication.code_url or publication.repository_url %}
+    <div class="publication-links">
+      {% if publication.other %}<span class="publication-other-venue">{{ venue }}</span>{% endif %}
+      {% if paper_link %}<a href="{{ paper_link }}" target="_blank" rel="noopener">Paper</a>{% endif %}
+      {% if publication.project_url %}<a href="{{ publication.project_url }}" target="_blank" rel="noopener">Project Page</a>{% endif %}
+      {% if publication.code_url %}<a href="{{ publication.code_url }}" target="_blank" rel="noopener">Code</a>{% endif %}
+      {% if publication.repository_url %}<a href="{{ publication.repository_url }}" target="_blank" rel="noopener">Repository</a>{% endif %}
+    </div>
+  {% endif %}
+
+{% if publication.other %}
+  </li>
+{% else %}
+    </div>
+  </article>
+{% endif %}

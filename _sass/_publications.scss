@@ -84,6 +84,30 @@
     font-size: 1.15rem;
   }
 
+  .publication-others-list {
+    margin: 0;
+    padding-left: 1.15rem;
+  }
+
+  .publication-other {
+    padding: 0.65rem 0;
+  }
+
+  .publication-other .publication-title {
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  .publication-other .publication-authors,
+  .publication-other .publication-links {
+    margin-top: 0.2rem;
+  }
+
+  .publication-other-venue {
+    color: #384b69;
+    font-weight: 600;
+  }
+
   .publication-entry {
     display: grid;
     gap: 0.65rem;
