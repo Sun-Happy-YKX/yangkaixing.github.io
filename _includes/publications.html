@@ -30,9 +30,11 @@
               {{ publication.venue }}{% if publication.year %} {{ publication.year }}{% endif %}{% if publication.status %} · {{ publication.status }}{% endif %}
             </p>
             {% if publication.image %}
-              {% assign image_src = publication.image | relative_url %}
               {% if publication.image contains "://" %}
                 {% assign image_src = publication.image %}
+              {% else %}
+                {% assign image_version = site.time | date: "%s" %}
+                {% assign image_src = publication.image | relative_url | append: "?v=" | append: image_version %}
               {% endif %}
               {% assign image_alt = publication.image_alt | default: publication.title %}
               <div class="publication-figure">
