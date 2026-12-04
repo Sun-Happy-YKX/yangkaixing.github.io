@@ -73,9 +73,10 @@
 - title: "BiTDiff: Fine-Grained 3D Conducting Motion Generation via BiMamba-Transformer Diffusion"
   category: "3D Avatar"
   other: true
-  authors: "Tianzhi Jia, <strong>Kaixing Yang</strong>, Xiaole Yang, Xulong Tang, Ke Qiu, Shikui Wei, Yao Zhao"
+  authors: "Tianzhi Jia, <strong>Kaixing Yang<sup>*</sup></strong>, Xiaole Yang, Xulong Tang, Ke Qiu, Shikui Wei, Yao Zhao"
   venue: "Neurocomputing"
   status: "Under Review"
+  note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   paper_url: "https://arxiv.org/abs/2604.04395"
   repository_url: "https://github.com/jiatianzhi/CM-Data"
 
