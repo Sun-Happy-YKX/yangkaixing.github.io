@@ -5,6 +5,19 @@
   document.querySelectorAll('.publication-showcase').forEach((video) => {
     const figure = video.closest('.publication-figure');
     const button = figure.querySelector('[data-showcase-play]');
+    const caption = figure.querySelector('[data-showcase-cues]');
+    if (caption) {
+      const initialText = caption.textContent;
+      const cues = JSON.parse(caption.dataset.showcaseCues).reverse();
+      const updateCaption = () => {
+        const cue = cues.find(({ time }) => time <= video.currentTime);
+        const text = cue?.text ?? initialText;
+        if (caption.textContent !== text) caption.textContent = text;
+      };
+      video.addEventListener('timeupdate', updateCaption);
+      video.addEventListener('seeked', updateCaption);
+      video.addEventListener('emptied', updateCaption);
+    }
     let requested = false;
     let retried = false;
     let loadTimer;

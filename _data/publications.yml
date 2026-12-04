@@ -18,6 +18,15 @@
   year: 2027
   status: "Under Review"
   showcase: "streammotusieg"
+  showcase_caption:
+    icon: "speech"
+    preview_ratio: "24 / 11"
+    text: "模仿李小龙，腾空侧踢，稳稳落地。\nBruce Lee flying side kick. Stick the landing."
+    cues:
+      - time: 8.75
+        text: "像托尼·贾一样，来几下有力的肘击。\nLike Tony Jaa. Throw a few hard elbows."
+      - time: 20.333
+        text: "来一段凌厉的咏春，像张晋那样。\nShow me sharp Wing Chun, Max Zhang style."
 
 - title: "StreamTalk: Streaming Co-Speech Gesture Generation with Key-Pose Anchoring"
   category: "3D Avatar"
@@ -26,6 +35,18 @@
   year: 2026
   image_alt: "Official gesture generation comparison of Ground Truth, StreamTalk, SemTalk, and GestureLSM"
   showcase: "streamtalk"
+  showcase_caption:
+    icon: "speech"
+    preview_ratio: "2 / 1"
+    text: "So when I have time to kill"
+    cues:
+      - { time: 0.833, text: "I like to play on the internet" }
+      - { time: 2.166, text: "and pay close attention to new fashion events" }
+      - { time: 5, text: "such as the New York Fashion Week" }
+      - { time: 7, text: "fashion magazine's inspirational books" }
+      - { time: 7.833, text: "and professional books" }
+      - { time: 9.458, text: "these books can give me the motivation" }
+      - { time: 11.666, text: "to be healthier and energetic" }
   demo_url: "https://www.youtube.com/watch?v=tKV3lWD6MDI&t=12s"
   paper_url: "https://arxiv.org/abs/2608.01643"
   project_url: "https://xiangyuezhang.com/StreamTalk/"
@@ -37,6 +58,10 @@
   venue: "ECCV"
   year: 2026
   showcase: "flowerdance"
+  showcase_caption:
+    icon: "music"
+    preview_ratio: "2 / 1"
+    text: "Over 4× baseline FPS · Expressive 3D dance"
   paper_url: "https://arxiv.org/abs/2511.21029"
   project_url: "https://sun-happy-ykx.github.io/FlowerDance/"
   code_url: "https://github.com/XulongT/FlowerDance"
@@ -47,7 +72,9 @@
   venue: "NeurIPS"
   year: 2025
   showcase: "megadance"
-  showcase_music_caption: "One Chinese-style track, four dance genres"
+  showcase_caption:
+    icon: "music"
+    text: "Genre control · 4 dances, 1 Chinese-style track"
   paper_url: "https://proceedings.neurips.cc/paper_files/paper/2025/file/102bd3c1076dfe98043b19340ac44e08-Paper-Conference.pdf"
   project_url: "https://sun-happy-ykx.github.io/MEGADance/"
   code_url: "https://github.com/XulongT/MEGADance"
@@ -112,6 +139,12 @@
   year: 2026
   status: "Highlight Oral"
   showcase: "omnidance"
+  showcase_caption:
+    icon: "music"
+    preview_ratio: "2 / 1"
+    text: "Same music · Different images"
+    cues:
+      - { time: 8, text: "Same image · Different music" }
   paper_url: "https://arxiv.org/abs/2606.30019"
   project_url: "https://sun-happy-ykx.github.io/OmniDance/"
   code_url: "https://github.com/AMAP-ML/OmniDance"
@@ -122,7 +155,9 @@
   venue: "SIGGRAPH"
   year: 2026
   showcase: "mace-dance"
-  showcase_caption: "Music-driven dance across diverse genres"
+  showcase_caption:
+    icon: "music"
+    text: "Music-driven dance across diverse genres"
   paper_url: "https://arxiv.org/abs/2512.18181"
   project_url: "https://sun-happy-ykx.github.io/MACE-Dance/"
   code_url: "https://github.com/AMAP-ML/MACE-Dance"
@@ -135,7 +170,9 @@
   status: "Oral"
   image_alt: "BeatDance shows the three highest-ranked dances for a music query in each of two examples"
   showcase: "beatdance"
-  showcase_music_caption: "Top 3 dance matches for the input track"
+  showcase_caption:
+    icon: "music"
+    text: "Top 3 dance matches for the input track"
   demo_url: "https://www.youtube.com/watch?v=xAIB5ucYiuI"
   paper_url: "https://doi.org/10.1145/3652583.3658045"
   code_url: "https://github.com/XulongT/BeatDance"

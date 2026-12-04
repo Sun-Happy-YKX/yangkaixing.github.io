@@ -205,7 +205,11 @@
     text-align: center;
   }
 
-  .publication-music-note {
+  .publication-caption-text {
+    white-space: pre-line;
+  }
+
+  .publication-caption-icon {
     flex: none;
     color: #275b9d;
     font-size: 1.2em;
@@ -213,12 +217,12 @@
   }
 
   @media (prefers-reduced-motion: no-preference) {
-    .publication-figure[data-showcase-playing][data-showcase-ready]:not([data-showcase-loading]) .publication-music-note {
-      animation: publication-music-pulse 0.9s ease-in-out infinite;
+    .publication-figure[data-showcase-playing][data-showcase-ready]:not([data-showcase-loading]) .publication-caption-icon {
+      animation: publication-caption-pulse 0.9s ease-in-out infinite;
     }
   }
 
-  @keyframes publication-music-pulse {
+  @keyframes publication-caption-pulse {
     50% { transform: translateY(-2px) rotate(-12deg) scale(1.12); }
   }
 
