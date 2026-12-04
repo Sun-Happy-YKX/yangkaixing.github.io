@@ -192,6 +192,36 @@
     visibility: visible;
   }
 
+  .publication-music-caption {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    margin: 0;
+    color: #173858;
+    font-size: 0.82rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  .publication-music-note {
+    flex: none;
+    color: #275b9d;
+    font-size: 1.2em;
+    line-height: 1;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .publication-figure[data-showcase-playing][data-showcase-ready]:not([data-showcase-loading]) .publication-music-note {
+      animation: publication-music-pulse 0.9s ease-in-out infinite;
+    }
+  }
+
+  @keyframes publication-music-pulse {
+    50% { transform: translateY(-2px) rotate(-12deg) scale(1.12); }
+  }
+
   .publication-video-loading {
     position: absolute;
     z-index: 2;

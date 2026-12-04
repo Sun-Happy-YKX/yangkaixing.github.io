@@ -41,6 +41,12 @@
               <span class="publication-video-loading" aria-hidden="true"></span>
             {% endif %}
           </div>
+          {% if publication.showcase_music_caption %}
+            <p class="publication-music-caption">
+              <span class="publication-music-note" aria-hidden="true">♪</span>
+              <span>{{ publication.showcase_music_caption | escape }}</span>
+            </p>
+          {% endif %}
         </div>
       {% else %}
         <p class="publication-badge">{{ venue }}</p>
