@@ -37,18 +37,28 @@ Hello! I’m Kaixing Yang, you can call me Mark! I am a fifth-year PhD student a
 <ul class="news-list">
   <li><time datetime="2026-12">2026.12</time> <strong>InterCoach</strong> was conditionally accepted to IEEE VR 2027.</li>
   <li><time datetime="2026-11">2026.11</time> <strong>MATHDance</strong> won the <strong><em>Best Paper Award</em></strong> at the <a href="https://huma2026.github.io/">ACM MM 2026 HUMA Workshop</a>.</li>
-  <li><span class="news-date">2026.07–08</span> <strong>CustomDance</strong> was accepted to SIGGRAPH Asia 2026 and featured in an <strong><em>interview</em></strong> with <em>Voyage Dallas Magazine</em>.</li>
-  <li><span class="news-date">2026.06–07</span> <strong>FlowerDance</strong>, <strong>OmniDance</strong>, and <strong>StreamTalk</strong> were accepted to ECCV 2026, with <strong>OmniDance</strong> selected for a <strong><em>Highlight Oral</em></strong> presentation.</li>
+  <li><time datetime="2026-08">2026.08</time> <strong>CustomDance</strong> was featured in an <strong><em>interview</em></strong> with <em>Voyage Dallas Magazine</em>.</li>
+  <li><time datetime="2026-07">2026.07</time> <strong>OmniDance</strong> was selected for a <strong><em>Highlight Oral</em></strong> at ECCV 2026.</li>
 </ul>
 
 <details class="news-archive">
-  <summary>Older news</summary>
+  <summary>More news</summary>
   <ul class="news-list">
+    <li><time datetime="2026-08">2026.08</time> <strong>MATHDance</strong> was accepted to the ACM MM 2026 HUMA Workshop.</li>
+    <li><time datetime="2026-07">2026.07</time> <strong>CustomDance</strong> was accepted to SIGGRAPH Asia 2026.</li>
+    <li><time datetime="2026-06">2026.06</time> <strong>FlowerDance</strong>, <strong>OmniDance</strong>, and <strong>StreamTalk</strong> were accepted to ECCV 2026.</li>
+    <li><time datetime="2026-05">2026.05</time> I started an internship in digital human generation at <strong>Tencent IEG</strong>.</li>
     <li><time datetime="2026-04">2026.04</time> <strong>MACE-Dance</strong> was accepted to SIGGRAPH 2026.</li>
     <li><time datetime="2026-03">2026.03</time> <strong>TokenDance</strong> was accepted to a CVPR 2026 workshop.</li>
+    <li><time datetime="2025-09">2025.09</time> I started an internship in human video generation at <strong>Amap, Alibaba</strong>.</li>
     <li><time datetime="2025-09">2025.09</time> <strong>MEGADance</strong> was accepted to NeurIPS 2025.</li>
     <li><time datetime="2025-07">2025.07</time> <strong>CoheDancers</strong> was accepted to ACM Multimedia 2025.</li>
-    <li><time datetime="2024-04">2024.04</time> <strong>CoDancers</strong> and <strong>BeatDance</strong> were accepted to ICMR 2024, with <strong>BeatDance</strong> selected for an <strong><em>Oral</em></strong> presentation.</li>
+    <li><time datetime="2024-10">2024.10</time> I started an internship in human video understanding at <strong>Zhibaiyuan Tech</strong>.</li>
+    <li><time datetime="2024-04">2024.04</time> <strong>BeatDance</strong> was selected for an <strong><em>Oral</em></strong> at ICMR 2024.</li>
+    <li><time datetime="2024-04">2024.04</time> <strong>CoDancers</strong> and <strong>BeatDance</strong> were accepted to ICMR 2024.</li>
+    <li><time datetime="2022-10">2022.10</time> I started an internship in 3D digital humans at <strong>PSYCHE Tech</strong>.</li>
+    <li><time datetime="2022-09">2022.09</time> I began my PhD in Data Science and Engineering at <strong>Renmin University of China</strong>.</li>
+    <li><time datetime="2018-09">2018.09</time> I began studying Software Engineering at <strong>Nankai University</strong>.</li>
   </ul>
 </details>
 
