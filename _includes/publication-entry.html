@@ -11,20 +11,18 @@
       {% endif %}
     </h4>
 {% else %}
-  <article class="publication-entry{% unless publication.image %} publication-entry--text{% endunless %}">
+  <article class="publication-entry{% unless publication.showcase or publication.image %} publication-entry--text{% endunless %}">
     <div class="publication-visual">
-      {% if publication.image %}
+      {% if publication.showcase or publication.image %}
         {% assign asset_version = site.time | date: "%s" %}
-        {% if publication.image contains "://" %}
-          {% assign image_src = publication.image %}
-        {% else %}
-          {% assign image_src = publication.image | relative_url | append: "?v=" | append: asset_version %}
-        {% endif %}
         {% assign image_alt = publication.image_alt | default: publication.title %}
         {% if publication.showcase %}
           {% capture showcase_path %}/assets/publication-videos/{{ publication.showcase }}{% endcapture %}
           {% assign image_src = showcase_path | append: '.webp' | relative_url | append: '?v=' | append: asset_version %}
-          {% assign image_alt = publication.title | split: ':' | first | append: ' video preview' %}
+        {% elsif publication.image contains "://" %}
+          {% assign image_src = publication.image %}
+        {% else %}
+          {% assign image_src = publication.image | relative_url | append: "?v=" | append: asset_version %}
         {% endif %}
         <div class="publication-figure">
           <div class="publication-figure-header">

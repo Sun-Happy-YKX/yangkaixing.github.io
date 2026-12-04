@@ -6,9 +6,7 @@
   authors: "<strong>Kaixing Yang</strong>, Xulong Tang, Ronghui Li, Xiangyue Zhang, Ziqiao Peng, Mingshuang Luo, Chenxi Zhao, Haoyu Wu, Ju Fan, Hongyan Liu, Puwei Wang, Zijiao Zeng, Jun He"
   venue: "TPAMI"
   status: "Under Review"
-  image: "/images/publications/FlashMotion-Teaser.webp"
   showcase: "flashmotion"
-  image_alt: "FlashMotion teaser comparing motion quality and throughput and showing text-to-motion, speech-to-gesture, and music-to-dance examples"
   paper_url: "https://arxiv.org/abs/2611.13626"
   project_url: "https://sun-happy-ykx.github.io/FlashMotion-Project/"
   code_url: "https://github.com/Sun-Happy-YKX/FlashMotion-release"
@@ -19,16 +17,13 @@
   venue: "SIGGRAPH"
   year: 2027
   status: "Under Review"
-  image: "/images/publications/StreamMotusIEG-Fig2.webp"
   showcase: "streammotusieg"
-  image_alt: "StreamMotusIEG Figure 2 overview showing generation and in-betweening, coarse-to-fine training, and hierarchical body-to-hand generation"
 
 - title: "StreamTalk: Streaming Co-Speech Gesture Generation with Key-Pose Anchoring"
   category: "3D Avatar"
   authors: "Xiangyue Zhang, Jianfang Li, Jiaxu Zhang, <strong>Kaixing Yang</strong>, Steven Hoi"
   venue: "ECCV"
   year: 2026
-  image: "/assets/publication-videos/streamtalk.webp"
   image_alt: "Official gesture generation comparison of Ground Truth, StreamTalk, SemTalk, and GestureLSM"
   showcase: "streamtalk"
   demo_url: "https://www.youtube.com/watch?v=tKV3lWD6MDI&t=12s"
@@ -41,7 +36,6 @@
   authors: "<strong>Kaixing Yang</strong>, Xulong Tang, Ziqiao Peng, Xiangyue Zhang, Puwei Wang, Jun He, Hongyan Liu"
   venue: "ECCV"
   year: 2026
-  image: "/images/publications/FlowerDance.png"
   showcase: "flowerdance"
   paper_url: "https://arxiv.org/abs/2511.21029"
   project_url: "https://sun-happy-ykx.github.io/FlowerDance/"
@@ -52,7 +46,6 @@
   authors: "<strong>Kaixing Yang</strong>, Xulong Tang, Ziqiao Peng, Yuxuan Hu, Jun He, Hongyan Liu"
   venue: "NeurIPS"
   year: 2025
-  image: "/images/publications/NeurIPS 2025.png"
   showcase: "megadance"
   paper_url: "https://proceedings.neurips.cc/paper_files/paper/2025/file/102bd3c1076dfe98043b19340ac44e08-Paper-Conference.pdf"
   project_url: "https://sun-happy-ykx.github.io/MEGADance/"
@@ -117,7 +110,6 @@
   venue: "ECCV"
   year: 2026
   status: "Highlight Oral"
-  image: "/images/publications/OmniDance.png"
   showcase: "omnidance"
   paper_url: "https://arxiv.org/abs/2606.30019"
   project_url: "https://sun-happy-ykx.github.io/OmniDance/"
@@ -128,9 +120,7 @@
   authors: "<strong>Kaixing Yang</strong>, Jiashu Zhu, Xulong Tang, Ziqiao Peng, Xiangyue Zhang, Puwei Wang, Jiahong Wu, Xiangxiang Chu, Hongyan Liu, Jun He"
   venue: "SIGGRAPH"
   year: 2026
-  image: "/images/publications/MACE-Dance.webp"
   showcase: "mace-dance"
-  image_alt: "MACE-Dance overview showing the Motion Expert and Appearance Expert cascade"
   paper_url: "https://arxiv.org/abs/2512.18181"
   project_url: "https://sun-happy-ykx.github.io/MACE-Dance/"
   code_url: "https://github.com/AMAP-ML/MACE-Dance"
@@ -141,7 +131,6 @@
   venue: "ICMR"
   year: 2024
   status: "Oral"
-  image: "/assets/publication-videos/beatdance.webp"
   image_alt: "BeatDance shows the three highest-ranked dances for a music query in each of two examples"
   showcase: "beatdance"
   demo_url: "https://www.youtube.com/watch?v=xAIB5ucYiuI"
@@ -155,7 +144,6 @@
   year: 2027
   status: "Under Review"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
-  image: "/assets/publication-videos/embodi.webp"
   image_alt: "EmBoDi mixed reality scene authoring demo"
   showcase: "embodi"
   project_url: "https://dearbobby9.github.io/projects/embodi/"
@@ -167,9 +155,7 @@
   venue: "TVCG"
   status: "Under Review"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
-  image: "/images/publications/R3Coach-overview.webp"
   showcase: "r3coach"
-  image_alt: "R3Coach system overview showing reconstruction, movement recommendation, and responsive guidance in XR fitness training"
 
 - title: "InterCoach: A Learner-Responsive XR System for Interactive Motor-Skill Training through Construction, Practice, and Correction Agents"
   category: "HCI"
@@ -178,7 +164,6 @@
   year: 2027
   status: "Conditionally Accepted"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
-  image: "/images/publications/InterCoach.webp"
   showcase: "intercoach"
 
 - title: "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control"
@@ -186,7 +171,6 @@
   authors: "Xulong Tang, <strong>Kaixing Yang<sup>*</sup></strong>, Xiaohu Guo, Prabhakaran Balakrishnan, Rawan Alghofaili"
   venue: "SIGGRAPH Asia"
   year: 2026
-  image: "/images/publications/CustomDance.png"
   showcase: "customdance"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   paper_url: "https://arxiv.org/abs/2608.06722"
