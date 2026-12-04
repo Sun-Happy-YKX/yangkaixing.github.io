@@ -128,13 +128,12 @@
 
     .publication-entry:not(.publication-entry--text) .publication-copy {
       align-self: center;
-      padding-top: 1.7rem;
     }
   }
 
   .publication-badge {
     display: inline-block;
-    margin: 0 0 0.4rem;
+    margin: 0;
     padding: 0.25rem 0.6rem;
     border-radius: 999px;
     background: #173b75;
@@ -144,12 +143,9 @@
     line-height: 1.25;
   }
 
-  .publication-entry--text .publication-badge {
-    margin-bottom: 0;
-  }
-
   .publication-figure {
     display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
     max-width: 400px;
     aspect-ratio: 16 / 9;
     overflow: hidden;
@@ -157,6 +153,11 @@
     border-radius: 0.55rem;
     background: #fff;
     box-shadow: 0 2px 5px rgba(23, 59, 117, 0.14);
+  }
+
+  .publication-figure .publication-badge {
+    justify-self: start;
+    margin: 0.4rem 0.45rem 0;
   }
 
   .publication-figure img {
