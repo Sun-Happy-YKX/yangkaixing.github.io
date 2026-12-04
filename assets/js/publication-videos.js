@@ -5,32 +5,6 @@
     button.title = label;
   };
 
-  document.querySelectorAll('[data-showcase-youtube]').forEach((button) => {
-    const figure = button.closest('.publication-figure');
-    const panel = button.closest('.publication-panel');
-    let player;
-    button.hidden = false;
-    button.addEventListener('click', () => {
-      player = document.createElement('iframe');
-      player.className = 'publication-showcase';
-      player.title = 'Official video demo';
-      player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-      player.allowFullscreen = true;
-      player.src = `https://www.youtube-nocookie.com/embed/${button.dataset.showcaseYoutube}?autoplay=1&mute=1&playsinline=1&start=${button.dataset.showcaseStart}`;
-      figure.append(player);
-      figure.dataset.showcaseReady = '';
-      button.hidden = true;
-    });
-    new MutationObserver(() => {
-      if (panel.hidden && player) {
-        player.remove();
-        player = null;
-        delete figure.dataset.showcaseReady;
-        button.hidden = false;
-      }
-    }).observe(panel, {attributes: true, attributeFilter: ['hidden']});
-  });
-
   const previews = Array.from(document.querySelectorAll('.publication-showcase'), (video) => {
     const figure = video.closest('.publication-figure');
     const playButton = figure.querySelector('[data-showcase-play]');

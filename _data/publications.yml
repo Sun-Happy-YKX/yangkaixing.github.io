@@ -29,8 +29,8 @@
   venue: "ECCV"
   year: 2026
   image: "/images/publications/StreamTalk.png"
-  youtube_id: "tKV3lWD6MDI"
-  youtube_start: 7
+  showcase: "streamtalk"
+  demo_url: "https://www.youtube.com/watch?v=tKV3lWD6MDI"
   paper_url: "https://arxiv.org/abs/2608.01643"
   project_url: "https://xiangyuezhang.com/StreamTalk/"
   code_url: "https://github.com/Xiangyue-Zhang/StreamTalk"
@@ -142,9 +142,22 @@
   status: "Oral"
   image: "/images/publications/ICMR 2024 1.png"
   image_alt: "BeatDance Figure 2 overview showing the InfoExtractor, Beat Blender, and Hubness Reducer for music-dance retrieval"
-  youtube_id: "xAIB5ucYiuI"
+  demo_url: "https://www.youtube.com/watch?v=xAIB5ucYiuI"
   paper_url: "https://doi.org/10.1145/3652583.3658045"
   code_url: "https://github.com/XulongT/BeatDance"
+
+- title: "EmBoDi: Embodied Director for Immersive XR Production"
+  category: "HCI"
+  authors: "Xulong Tang, <strong>Kaixing Yang<sup>*</sup></strong>, Xiaohu Guo, Prabhakaran Balakrishnan, Rawan Alghofaili"
+  venue: "SIGGRAPH"
+  year: 2027
+  status: "Under Review"
+  note: "<sup>*</sup> Project Leader &amp; Co-First Author."
+  image: "/assets/publication-videos/embodi.webp"
+  image_alt: "EmBoDi mixed reality scene authoring demo"
+  showcase: "embodi"
+  project_url: "https://dearbobby9.github.io/projects/embodi/"
+  code_url: "https://github.com/XulongT/EmboDi"
 
 - title: "R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training"
   category: "HCI"
@@ -177,14 +190,3 @@
   paper_url: "https://arxiv.org/abs/2608.06722"
   project_url: "https://xulongt.github.io/customdance-project-page/"
   code_url: "https://github.com/XulongT/CustomDance"
-
-- title: "EmBoDi: Embodied Director"
-  category: "HCI"
-  authors: "Xulong Tang, <strong>Kaixing Yang<sup>*</sup></strong>, Xiaohu Guo, Prabhakaran Balakrishnan, Rawan Alghofaili"
-  venue: "SIGGRAPH"
-  year: 2027
-  status: "Under Review"
-  image: "/assets/publication-videos/embodi.webp"
-  image_alt: "EmBoDi mixed reality scene authoring demo"
-  showcase: "embodi"
-  project_url: "https://dearbobby9.github.io/projects/embodi/"
