@@ -7,6 +7,7 @@
   venue: "TPAMI"
   status: "Under Review"
   image: "/images/publications/FlashMotion-Teaser.webp"
+  showcase: "flashmotion"
   image_alt: "FlashMotion teaser comparing motion quality and throughput and showing text-to-motion, speech-to-gesture, and music-to-dance examples"
   paper_url: "https://arxiv.org/abs/2611.13626"
   project_url: "https://sun-happy-ykx.github.io/FlashMotion-Project/"
@@ -19,6 +20,7 @@
   year: 2027
   status: "Under Review"
   image: "/images/publications/StreamMotusIEG-Fig2.webp"
+  showcase: "streammotusieg"
   image_alt: "StreamMotusIEG Figure 2 overview showing generation and in-betweening, coarse-to-fine training, and hierarchical body-to-hand generation"
 
 - title: "StreamTalk: Streaming Co-Speech Gesture Generation with Key-Pose Anchoring"
@@ -27,6 +29,8 @@
   venue: "ECCV"
   year: 2026
   image: "/images/publications/StreamTalk.png"
+  youtube_id: "tKV3lWD6MDI"
+  youtube_start: 7
   paper_url: "https://arxiv.org/abs/2608.01643"
   project_url: "https://xiangyuezhang.com/StreamTalk/"
   code_url: "https://github.com/Xiangyue-Zhang/StreamTalk"
@@ -37,6 +41,7 @@
   venue: "ECCV"
   year: 2026
   image: "/images/publications/FlowerDance.png"
+  showcase: "flowerdance"
   paper_url: "https://arxiv.org/abs/2511.21029"
   project_url: "https://sun-happy-ykx.github.io/FlowerDance/"
   code_url: "https://github.com/XulongT/FlowerDance"
@@ -47,6 +52,7 @@
   venue: "NeurIPS"
   year: 2025
   image: "/images/publications/NeurIPS 2025.png"
+  showcase: "megadance"
   paper_url: "https://proceedings.neurips.cc/paper_files/paper/2025/file/102bd3c1076dfe98043b19340ac44e08-Paper-Conference.pdf"
   project_url: "https://sun-happy-ykx.github.io/MEGADance/"
   code_url: "https://github.com/XulongT/MEGADance"
@@ -111,6 +117,7 @@
   year: 2026
   status: "Highlight Oral"
   image: "/images/publications/OmniDance.png"
+  showcase: "omnidance"
   paper_url: "https://arxiv.org/abs/2606.30019"
   project_url: "https://sun-happy-ykx.github.io/OmniDance/"
   code_url: "https://github.com/AMAP-ML/OmniDance"
@@ -121,6 +128,7 @@
   venue: "SIGGRAPH"
   year: 2026
   image: "/images/publications/MACE-Dance.webp"
+  showcase: "mace-dance"
   image_alt: "MACE-Dance overview showing the Motion Expert and Appearance Expert cascade"
   paper_url: "https://arxiv.org/abs/2512.18181"
   project_url: "https://sun-happy-ykx.github.io/MACE-Dance/"
@@ -134,6 +142,7 @@
   status: "Oral"
   image: "/images/publications/ICMR 2024 1.png"
   image_alt: "BeatDance Figure 2 overview showing the InfoExtractor, Beat Blender, and Hubness Reducer for music-dance retrieval"
+  youtube_id: "xAIB5ucYiuI"
   paper_url: "https://doi.org/10.1145/3652583.3658045"
   code_url: "https://github.com/XulongT/BeatDance"
 
@@ -144,6 +153,7 @@
   status: "Under Review"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   image: "/images/publications/R3Coach-overview.webp"
+  showcase: "r3coach"
   image_alt: "R3Coach system overview showing reconstruction, movement recommendation, and responsive guidance in XR fitness training"
 
 - title: "InterCoach: A Learner-Responsive XR System for Interactive Motor-Skill Training through Construction, Practice, and Correction Agents"
@@ -154,6 +164,7 @@
   status: "Conditionally Accepted"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   image: "/images/publications/InterCoach.webp"
+  showcase: "intercoach"
 
 - title: "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control"
   category: "HCI"
@@ -161,7 +172,19 @@
   venue: "SIGGRAPH Asia"
   year: 2026
   image: "/images/publications/CustomDance.png"
+  showcase: "customdance"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   paper_url: "https://arxiv.org/abs/2608.06722"
   project_url: "https://xulongt.github.io/customdance-project-page/"
   code_url: "https://github.com/XulongT/CustomDance"
+
+- title: "EmBoDi: Embodied Director"
+  category: "HCI"
+  authors: "Xulong Tang, <strong>Kaixing Yang<sup>*</sup></strong>, Xiaohu Guo, Prabhakaran Balakrishnan, Rawan Alghofaili"
+  venue: "SIGGRAPH"
+  year: 2027
+  status: "Under Review"
+  image: "/assets/publication-videos/embodi.webp"
+  image_alt: "EmBoDi mixed reality scene authoring demo"
+  showcase: "embodi"
+  project_url: "https://dearbobby9.github.io/projects/embodi/"

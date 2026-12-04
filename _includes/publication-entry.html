@@ -24,6 +24,23 @@
         <div class="publication-figure">
           <p class="publication-badge">{{ venue }}</p>
           <img src="{{ image_src }}" alt="{{ image_alt | escape }}" loading="lazy">
+          {% if publication.showcase %}
+            {% capture showcase_path %}/assets/publication-videos/{{ publication.showcase }}{% endcapture %}
+            {% assign showcase_poster = showcase_path | append: '.webp' | relative_url %}
+            <video class="publication-showcase" data-source="{{ showcase_path | append: '.mp4' | relative_url }}"
+              poster="{{ showcase_poster }}" muted loop playsinline preload="none"
+              aria-label="{{ publication.title | split: ':' | first | escape }} video showcase"></video>
+            <div class="publication-video-controls">
+              <button type="button" class="publication-video-play" data-showcase-play aria-label="Play showcase"
+                title="Play showcase" hidden><span aria-hidden="true"></span></button>
+            </div>
+          {% elsif publication.youtube_id %}
+            <div class="publication-video-controls">
+              <button type="button" class="publication-video-play" data-showcase-youtube="{{ publication.youtube_id }}"
+                data-showcase-start="{{ publication.youtube_start | default: 0 }}"
+                aria-label="Play official demo" title="Play official demo" hidden><span aria-hidden="true"></span></button>
+            </div>
+          {% endif %}
         </div>
       {% else %}
         <p class="publication-badge">{{ venue }}</p>
@@ -43,13 +60,14 @@
 
   {% assign paper_link = publication.paper_url %}
   {% if publication.other %}{% assign paper_link = nil %}{% endif %}
-  {% if publication.other or paper_link or publication.project_url or publication.code_url or publication.repository_url %}
+  {% if publication.other or paper_link or publication.project_url or publication.code_url or publication.repository_url or publication.youtube_id %}
     <div class="publication-links">
       {% if publication.other %}<span class="publication-other-venue">{{ venue }}</span>{% endif %}
       {% if paper_link %}<a href="{{ paper_link }}" target="_blank" rel="noopener">Paper</a>{% endif %}
       {% if publication.project_url %}<a href="{{ publication.project_url }}" target="_blank" rel="noopener">Project Page</a>{% endif %}
       {% if publication.code_url %}<a href="{{ publication.code_url }}" target="_blank" rel="noopener">Code</a>{% endif %}
       {% if publication.repository_url %}<a href="{{ publication.repository_url }}" target="_blank" rel="noopener">Repository</a>{% endif %}
+      {% if publication.youtube_id %}<a href="https://www.youtube.com/watch?v={{ publication.youtube_id }}" target="_blank" rel="noopener">Official Demo</a>{% endif %}
     </div>
   {% endif %}
 
