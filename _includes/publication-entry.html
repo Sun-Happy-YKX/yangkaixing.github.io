@@ -21,7 +21,7 @@
           {% assign image_src = publication.image | relative_url | append: "?v=" | append: asset_version %}
         {% endif %}
         {% assign image_alt = publication.image_alt | default: publication.title %}
-        <div class="publication-figure">
+        <div class="publication-figure"{% if publication.badge_position %} data-badge-position="{{ publication.badge_position }}"{% endif %}>
           <p class="publication-badge">{{ venue }}</p>
           <img src="{{ image_src }}" alt="{{ image_alt | escape }}" loading="lazy">
           {% if publication.showcase %}
@@ -30,6 +30,7 @@
             <video class="publication-showcase" data-source="{{ showcase_path | append: '.mp4' | relative_url | append: '?v=' | append: asset_version }}"
               poster="{{ showcase_poster }}" muted loop playsinline disablepictureinpicture preload="none"
               aria-label="{{ publication.title | split: ':' | first | escape }} video showcase"></video>
+            <span class="publication-video-loading" aria-hidden="true"></span>
             <div class="publication-video-controls">
               <button type="button" class="publication-video-play" data-showcase-play aria-label="Play showcase"
                 title="Play showcase" hidden><span aria-hidden="true"></span></button>

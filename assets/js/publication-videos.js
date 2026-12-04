@@ -11,13 +11,18 @@
     let onscreen = false;
     let manualPlayback = false;
     let userPaused = false;
+    const stopLoading = () => delete figure.dataset.showcaseLoading;
 
     const play = () => {
+      if (video.readyState < HTMLMediaElement.HAVE_FUTURE_DATA) {
+        figure.dataset.showcaseLoading = '';
+      }
       if (!video.hasAttribute('src')) {
         video.src = video.dataset.source;
       }
       video.play().catch(() => {
-        // The preview remains manually playable if the browser blocks autoplay.
+        stopLoading();
+        playButton.hidden = false;
       });
     };
 
@@ -27,10 +32,11 @@
         play();
       } else {
         video.pause();
+        stopLoading();
       }
     };
 
-    playButton.hidden = false;
+    playButton.hidden = !motionPreference.matches;
     playButton.addEventListener('click', () => {
       userPaused = !video.paused;
       manualPlayback = !userPaused;
@@ -46,20 +52,31 @@
     });
 
     video.addEventListener('playing', () => {
+      stopLoading();
+      figure.dataset.showcaseReady = '';
       figure.dataset.showcasePlaying = '';
+      playButton.hidden = false;
       updateLabel(playButton, 'Pause showcase');
       if (!onscreen || document.hidden) video.pause();
     });
 
     video.addEventListener('pause', () => {
+      stopLoading();
       delete figure.dataset.showcasePlaying;
       updateLabel(playButton, 'Play showcase');
     });
 
     video.addEventListener('error', () => {
+      stopLoading();
       delete figure.dataset.showcaseReady;
       delete figure.dataset.showcasePlaying;
       playButton.hidden = true;
+    });
+
+    video.addEventListener('waiting', () => {
+      if (!video.paused && onscreen && !document.hidden) {
+        figure.dataset.showcaseLoading = '';
+      }
     });
 
     return {
@@ -80,9 +97,9 @@
     const previewByVideo = new Map(previews.map((preview) => [preview.video, preview]));
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
-        previewByVideo.get(entry.target).setVisible(entry.intersectionRatio >= 0.45);
+        previewByVideo.get(entry.target).setVisible(entry.intersectionRatio >= 0.15);
       });
-    }, { threshold: 0.45 });
+    }, { threshold: 0.15 });
     previews.forEach((preview) => observer.observe(preview.video));
     motionPreference.addEventListener('change', updateAll);
     document.addEventListener('visibilitychange', updateAll);

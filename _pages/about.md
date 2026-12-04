@@ -38,7 +38,7 @@ Hello! I’m Kaixing Yang, you can call me Mark! I am a fifth-year PhD student a
   <li><time datetime="2026-12">2026.12</time> <strong>InterCoach</strong> was conditionally accepted to IEEE VR 2027.</li>
   <li><time datetime="2026-11">2026.11</time> <strong>MATHDance</strong> won the <strong><em>Best Paper Award</em></strong> at the <a href="https://huma2026.github.io/">ACM MM 2026 HUMA Workshop</a>.</li>
   <li><time datetime="2026-10">2026.10</time> I received the <strong>National Scholarship</strong> (<span lang="zh-CN">国家奖学金</span>) at <strong>Renmin University of China</strong>.</li>
-  <li><time datetime="2026-08">2026.08</time> <strong>CustomDance</strong> was featured in an <strong><em>interview</em></strong> with <em>Voyage Dallas Magazine</em>.</li>
+  <li><time datetime="2026-08">2026.08</time> <em>Voyage Dallas Magazine</em> published a <strong><em>dedicated interview</em></strong> about <strong>CustomDance</strong>.</li>
   <li><time datetime="2026-07">2026.07</time> <strong>OmniDance</strong> was selected for a <strong><em>Highlight Oral</em></strong> at ECCV 2026.</li>
 </ul>
 
