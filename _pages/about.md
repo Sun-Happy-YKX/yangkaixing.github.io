@@ -72,3 +72,8 @@ Maintain publications in /_data/publications.yml.
 This section is rendered by /_includes/publications.html.
 {% endcomment %}
 {% include publications.html %}
+
+<span class='anchor' id='community-service'></span>
+# 🤝 Community Service
+
+At the School of Information, Renmin University of China, I served as president of the Graduate Youth Volunteer Association from September 2024 to June 2025, after leading its administrative team from September 2023 to June 2024. I received the university's **Outstanding Student Leader** honor in 2024 and 2025. Earlier, I completed a volunteer internship at a Development and Reform Commission through Tianjin's Yangfan program for university students (October–December 2021) and received an **Outstanding Volunteer** honor for COVID-19 response work in Lingchuan County, Guilin (January–March 2020).
