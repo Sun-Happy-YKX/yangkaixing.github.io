@@ -146,6 +146,7 @@
   .publication-figure {
     position: relative;
     display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
     max-width: 400px;
     aspect-ratio: 16 / 9;
     overflow: hidden;
@@ -156,14 +157,18 @@
   }
 
   .publication-figure .publication-badge {
-    position: absolute;
-    z-index: 1;
-    inset-block-start: 0.4rem;
-    inset-inline-start: 0.45rem;
+    justify-self: start;
+    margin: 0.4rem 0.45rem 0.3rem;
     max-inline-size: calc(100% - 0.9rem);
     background: rgba(16, 43, 83, 0.86);
     backdrop-filter: blur(4px);
     text-shadow: 0 1px 2px rgba(12, 25, 49, 0.35);
+  }
+
+  .publication-preview {
+    position: relative;
+    min-height: 0;
+    overflow: hidden;
   }
 
   .publication-figure img {
