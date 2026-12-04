@@ -144,8 +144,8 @@
   }
 
   .publication-figure {
+    position: relative;
     display: grid;
-    grid-template-rows: auto minmax(0, 1fr);
     max-width: 400px;
     aspect-ratio: 16 / 9;
     overflow: hidden;
@@ -156,8 +156,11 @@
   }
 
   .publication-figure .publication-badge {
-    justify-self: start;
-    margin: 0.4rem 0.45rem 0;
+    position: absolute;
+    z-index: 1;
+    inset-block-start: 0.4rem;
+    inset-inline-start: 0.45rem;
+    max-inline-size: calc(100% - 0.9rem);
   }
 
   .publication-figure img {
