@@ -57,8 +57,8 @@ Hello! I’m Kaixing Yang, you can call me Mark! I am a fifth-year PhD student a
     <li><time datetime="2024-04">2024.04</time> <strong>BeatDance</strong> was selected for an <strong><em>Oral</em></strong> at ICMR 2024.</li>
     <li><time datetime="2024-04">2024.04</time> <strong>CoDancers</strong> and <strong>BeatDance</strong> were accepted to ICMR 2024.</li>
     <li><time datetime="2022-10">2022.10</time> I started an internship in 3D digital humans at <strong>PSYCHE Tech</strong>.</li>
-    <li><time datetime="2022-09">2022.09</time> I began my PhD in Data Science and Engineering at <strong>Renmin University of China</strong>.</li>
-    <li><time datetime="2018-09">2018.09</time> I began my undergraduate studies in Software Engineering at <strong>Nankai University</strong>.</li>
+    <li><time datetime="2022-09">2022.09</time> I began my PhD at <strong>Renmin University of China</strong>.</li>
+    <li><time datetime="2018-09">2018.09</time> I began my undergraduate studies at <strong>Nankai University</strong>.</li>
   </ul>
 </details>
 
