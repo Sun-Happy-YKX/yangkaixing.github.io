@@ -129,11 +129,12 @@
 
 - title: "BeatDance: A Beat-Based Model-Agnostic Contrastive Learning Framework for Music-Dance Retrieval"
   category: "2D Avatar"
-  other: true
   authors: "<strong>Kaixing Yang</strong>, Xukun Zhou, Xulong Tang, Ran Diao, Hongyan Liu, Jun He, Zhaoxin Fan"
   venue: "ICMR"
   year: 2024
   status: "Oral"
+  image: "/images/publications/ICMR 2024 1.png"
+  image_alt: "BeatDance Figure 2 overview showing the InfoExtractor, Beat Blender, and Hubness Reducer for music-dance retrieval"
   paper_url: "https://doi.org/10.1145/3652583.3658045"
   code_url: "https://github.com/XulongT/BeatDance"
 
