@@ -7,7 +7,7 @@
       {% assign category_id = category | slugify %}
       <button class="publication-tab" type="button" role="tab" id="publication-tab-{{ category_id }}" aria-controls="publications-{{ category_id }}" aria-selected="false" tabindex="-1">
         {% if category == "HCI" %}
-          Avatar Interaction
+          Human-Computer Interaction
         {% else %}
           {{ category }} <span class="publication-tab-qualifier">Generation</span>
         {% endif %}
@@ -20,7 +20,7 @@
     {% assign category_id = category | slugify %}
     <section class="publication-panel" id="publications-{{ category_id }}">
       <h2 class="publication-panel-heading">
-        {% if category == "HCI" %}Avatar Interaction{% else %}{{ category }} Generation{% endif %}
+        {% if category == "HCI" %}Human-Computer Interaction{% else %}{{ category }} Generation{% endif %}
       </h2>
 
       {% for publication in category_publications %}
