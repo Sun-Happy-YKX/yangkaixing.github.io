@@ -22,7 +22,13 @@
         {% endif %}
         {% assign image_alt = publication.image_alt | default: publication.title %}
         <div class="publication-figure">
-          <p class="publication-badge">{{ venue }}</p>
+          <div class="publication-figure-header">
+            <p class="publication-badge">{{ venue }}</p>
+            {% if publication.showcase %}
+              <button type="button" class="publication-video-play" data-showcase-play aria-label="Play showcase"
+                title="Play showcase" hidden><span aria-hidden="true"></span></button>
+            {% endif %}
+          </div>
           <div class="publication-preview">
             <img src="{{ image_src }}" alt="{{ image_alt | escape }}" loading="lazy">
             {% if publication.showcase %}
@@ -32,10 +38,6 @@
                 poster="{{ showcase_poster }}" muted loop playsinline disablepictureinpicture preload="none"
                 aria-label="{{ publication.title | split: ':' | first | escape }} video showcase"></video>
               <span class="publication-video-loading" aria-hidden="true"></span>
-              <div class="publication-video-controls">
-                <button type="button" class="publication-video-play" data-showcase-play aria-label="Play showcase"
-                  title="Play showcase" hidden><span aria-hidden="true"></span></button>
-              </div>
             {% endif %}
           </div>
         </div>
