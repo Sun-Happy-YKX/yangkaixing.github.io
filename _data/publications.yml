@@ -14,6 +14,7 @@
 
 - title: "StreamMotusIEG: Streaming Text-to-Motion Generation with Interactivity, Expressiveness, and Granularity"
   category: "3D Avatar"
+  authors: "<strong>Kaixing Yang</strong>, Mingshuang Luo, Ronghui Li, Xiangyue Zhang, Zijiao Zeng"
   venue: "SIGGRAPH"
   status: "Under Review"
   image: "/images/publications/StreamMotusIEG.webp"
