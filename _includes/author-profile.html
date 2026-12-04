@@ -29,7 +29,7 @@
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i> Website</a></li>
       {% endif %}
       {% if author.email %}
-        <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
+        <li><a href="mailto:{{ author.email | escape }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> {{ author.email | escape }}</a></li>
       {% endif %}
       {% if author.phone %}
         <li><a href="tel:{{ author.phone | remove: ' ' | escape }}"><i class="fas fa-fw fa-phone" aria-hidden="true"></i> {{ author.phone | escape }}</a></li>
@@ -127,7 +127,7 @@
         <a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i></a>
       {% endif %}
       {% if author.email %}
-        <a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
+        <a href="mailto:{{ author.email | escape }}" aria-label="Email {{ author.email | escape }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
       {% endif %}
       {% if author.phone %}
         <a href="tel:{{ author.phone | remove: ' ' | escape }}" aria-label="Call {{ author.phone | escape }}"><i class="fas fa-fw fa-phone" aria-hidden="true"></i></a>
