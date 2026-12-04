@@ -21,7 +21,7 @@
           {% assign image_src = publication.image | relative_url | append: "?v=" | append: asset_version %}
         {% endif %}
         {% assign image_alt = publication.image_alt | default: publication.title %}
-        <div class="publication-figure"{% if publication.badge_position %} data-badge-position="{{ publication.badge_position }}"{% endif %}>
+        <div class="publication-figure">
           <p class="publication-badge">{{ venue }}</p>
           <img src="{{ image_src }}" alt="{{ image_alt | escape }}" loading="lazy">
           {% if publication.showcase %}
@@ -62,7 +62,7 @@
       {% if publication.project_url %}<a href="{{ publication.project_url }}" target="_blank" rel="noopener">Project Page</a>{% endif %}
       {% if publication.code_url %}<a href="{{ publication.code_url }}" target="_blank" rel="noopener">Code</a>{% endif %}
       {% if publication.repository_url %}<a href="{{ publication.repository_url }}" target="_blank" rel="noopener">Repository</a>{% endif %}
-      {% if publication.demo_url %}<a href="{{ publication.demo_url }}" target="_blank" rel="noopener">Official Demo</a>{% endif %}
+      {% if publication.demo_url %}<a href="{{ publication.demo_url | escape }}" target="_blank" rel="noopener">Official Demo</a>{% endif %}
     </div>
   {% endif %}
 

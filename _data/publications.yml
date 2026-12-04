@@ -21,7 +21,6 @@
   status: "Under Review"
   image: "/images/publications/StreamMotusIEG-Fig2.webp"
   showcase: "streammotusieg"
-  badge_position: "center"
   image_alt: "StreamMotusIEG Figure 2 overview showing generation and in-betweening, coarse-to-fine training, and hierarchical body-to-hand generation"
 
 - title: "StreamTalk: Streaming Co-Speech Gesture Generation with Key-Pose Anchoring"
@@ -31,7 +30,7 @@
   year: 2026
   image: "/images/publications/StreamTalk.png"
   showcase: "streamtalk"
-  demo_url: "https://www.youtube.com/watch?v=tKV3lWD6MDI"
+  demo_url: "https://www.youtube.com/watch?v=tKV3lWD6MDI&t=12s"
   paper_url: "https://arxiv.org/abs/2608.01643"
   project_url: "https://xiangyuezhang.com/StreamTalk/"
   code_url: "https://github.com/Xiangyue-Zhang/StreamTalk"
@@ -168,7 +167,6 @@
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   image: "/images/publications/R3Coach-overview.webp"
   showcase: "r3coach"
-  badge_position: "right"
   image_alt: "R3Coach system overview showing reconstruction, movement recommendation, and responsive guidance in XR fitness training"
 
 - title: "InterCoach: A Learner-Responsive XR System for Interactive Motor-Skill Training through Construction, Practice, and Correction Agents"
@@ -180,7 +178,6 @@
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   image: "/images/publications/InterCoach.webp"
   showcase: "intercoach"
-  badge_position: "right"
 
 - title: "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control"
   category: "HCI"
