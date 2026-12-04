@@ -134,6 +134,7 @@
   status: "Oral"
   image_alt: "BeatDance shows the three highest-ranked dances for a music query in each of two examples"
   showcase: "beatdance"
+  showcase_music_caption: "Top 3 dance matches for the input track"
   demo_url: "https://www.youtube.com/watch?v=xAIB5ucYiuI"
   paper_url: "https://doi.org/10.1145/3652583.3658045"
   code_url: "https://github.com/XulongT/BeatDance"
