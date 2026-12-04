@@ -139,3 +139,11 @@
   status: "Conditionally Accepted"
   note: "<sup>*</sup> Co-First Author &amp; Project Leader."
   image: "/images/publications/InterCoach.webp"
+
+- title: "R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training"
+  category: "HCI"
+  authors: "Xulong Tang, <strong>Kaixing Yang</strong>, Difan Jia, Baoming Zhang, Yuxiao Wang, Omeed E. Ashtiani, Ruiyu Mao, Chandramallika Basak, Xiaohu Guo, Balakrishnan Prabhakaran, Rawan Alghofaili"
+  venue: "TVCG"
+  status: "Under Review"
+  image: "/images/publications/R3Coach.webp"
+  image_alt: "R3Coach teaser showing reconstruction, movement recommendation, and responsive guidance in XR fitness training"

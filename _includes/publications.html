@@ -6,7 +6,13 @@
     {% assign category_publications = publications | where: "category", category %}
     {% if category_publications.size > 0 %}
       <section class="paper-group" aria-labelledby="publications-{{ category | slugify }}">
-        <h2 class="paper-group-title" id="publications-{{ category | slugify }}">{{ category }}</h2>
+        <h2 class="paper-group-title" id="publications-{{ category | slugify }}">
+          {% if category == "HCI" %}
+            Avatar Interaction
+          {% else %}
+            {{ category }} <span class="paper-group-qualifier">Generation</span>
+          {% endif %}
+        </h2>
 
         {% for publication in category_publications %}
           <article class="paper-box">
