@@ -17,8 +17,8 @@
   authors: "<strong>Kaixing Yang</strong>, Mingshuang Luo, Ronghui Li, Xiangyue Zhang, Zijiao Zeng"
   venue: "SIGGRAPH"
   status: "Under Review"
-  image: "/images/publications/StreamMotusIEG-overview.webp"
-  image_alt: "StreamMotusIEG method showing the motion in-betweening, body and hand generators, and streaming inference"
+  image: "/images/publications/StreamMotusIEG-Fig2.webp"
+  image_alt: "StreamMotusIEG Figure 2 overview showing generation and in-betweening, coarse-to-fine training, and hierarchical body-to-hand generation"
 
 - title: "StreamTalk: Streaming Co-Speech Gesture Generation with Key-Pose Anchoring"
   category: "3D Avatar"
