@@ -410,3 +410,65 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+.affiliation-list {
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.1rem 1rem;
+    align-items: start;
+    margin: 0;
+    padding: 0.45rem 0;
+    scroll-margin-top: 5rem;
+  }
+
+  li + li {
+    border-top: 1px solid $border-color;
+  }
+}
+
+.affiliation-list--education li {
+  grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+  column-gap: 0.7rem;
+}
+
+.affiliation-name {
+  display: block;
+  font-weight: 700;
+}
+
+.affiliation-detail,
+.affiliation-dates {
+  display: block;
+  color: $dark-gray;
+  font-size: 0.9em;
+}
+
+.affiliation-dates {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.affiliation-logo {
+  width: 2.05rem;
+  height: 2.05rem;
+  object-fit: contain;
+  align-self: center;
+}
+
+@media (max-width: 36em) {
+  .affiliation-list li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .affiliation-list--education li {
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+  }
+
+  .affiliation-logo {
+    grid-row: span 2;
+  }
+}

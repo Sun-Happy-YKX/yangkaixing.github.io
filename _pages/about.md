@@ -21,46 +21,90 @@ Hello! I’m Kaixing Yang, you can call me Mark! I am a 5th-year PhD student at 
 
 <span class='anchor' id='education'></span>
 # 📖 Education
-- *2022.09 - present*, PhD in Data Science and Engineering, Renmin University of China
-- *2018.09 - 2022.06*, Undergraduate in Software Engineering, Nankai University
+
+<ul class="affiliation-list affiliation-list--education" role="list">
+  <li id="education-renmin">
+    <img class="affiliation-logo" src="{{ '/images/affiliations/renmin-university.png' | relative_url }}" alt="" width="36" height="36">
+    <div>
+      <span class="affiliation-name"><a href="https://www.ruc.edu.cn/">Renmin University of China</a></span>
+      <span class="affiliation-detail">PhD in Data Science and Engineering</span>
+    </div>
+    <span class="affiliation-dates"><time datetime="2022-09">2022.09</time> – present</span>
+  </li>
+  <li id="education-nankai">
+    <img class="affiliation-logo" src="{{ '/images/affiliations/nankai-university.png' | relative_url }}" alt="" width="36" height="36">
+    <div>
+      <span class="affiliation-name"><a href="https://www.nankai.edu.cn/">Nankai University</a></span>
+      <span class="affiliation-detail">Undergraduate in Software Engineering</span>
+    </div>
+    <span class="affiliation-dates"><time datetime="2018-09">2018.09</time> – <time datetime="2022-06">2022.06</time></span>
+  </li>
+</ul>
 
 <span class='anchor' id='internships'></span>
 # 💻 Internships
-- *2026.05 - present*, Algorithm Intern (Digital Human Generation), Tencent IEG (青云计划), Shenzhen, China
-- *2025.09 - 2026.04*, Algorithm Intern (Human Video Generation), Amap Alibaba, Beijing, China
-- *2024.10 - 2025.06*, Algorithm Intern (Human Video Understanding), Zhibaiyuan Tech Inc, Beijing, China
-- *2022.10 - 2024.01*, Algorithm Intern (3D Digital Human), PSYCHE Tech Inc, Beijing, China
+
+<ul class="affiliation-list" role="list">
+  <li id="internship-tencent">
+    <div>
+      <span class="affiliation-name"><a href="https://www.tencent.com/en-us/">Tencent IEG</a> (<span lang="zh-CN">青云计划</span>)</span>
+      <span class="affiliation-detail">Algorithm Intern (Digital Human Generation) · Shenzhen, China</span>
+    </div>
+    <span class="affiliation-dates"><time datetime="2026-05">2026.05</time> – present</span>
+  </li>
+  <li id="internship-amap">
+    <div>
+      <span class="affiliation-name"><a href="https://www.alibabagroup.com/en-US/about-alibaba">Amap Alibaba</a></span>
+      <span class="affiliation-detail">Algorithm Intern (Human Video Generation) · Beijing, China</span>
+    </div>
+    <span class="affiliation-dates"><time datetime="2025-09">2025.09</time> – <time datetime="2026-04">2026.04</time></span>
+  </li>
+  <li id="internship-zhibaiyuan">
+    <div>
+      <span class="affiliation-name">Zhibaiyuan Tech Inc</span>
+      <span class="affiliation-detail">Algorithm Intern (Human Video Understanding) · Beijing, China</span>
+    </div>
+    <span class="affiliation-dates"><time datetime="2024-10">2024.10</time> – <time datetime="2025-06">2025.06</time></span>
+  </li>
+  <li id="internship-psyai">
+    <div>
+      <span class="affiliation-name"><a href="https://www.psyai.com/">PSYCHE Tech Inc</a></span>
+      <span class="affiliation-detail">Algorithm Intern (3D Digital Human) · Beijing, China</span>
+    </div>
+    <span class="affiliation-dates"><time datetime="2022-10">2022.10</time> – <time datetime="2024-01">2024.01</time></span>
+  </li>
+</ul>
 
 <span class='anchor' id='news'></span>
 # 🔥 News
 
 <ul class="news-list">
-  <li><time datetime="2026-12">2026.12</time> <strong>InterCoach</strong> was conditionally accepted to IEEE VR 2027.</li>
-  <li><time datetime="2026-11">2026.11</time> <strong>MATHDance</strong> won the <strong><em>Best Paper Award</em></strong> at the <a href="https://huma2026.github.io/">ACM MM 2026 HUMA Workshop</a>.</li>
-  <li><time datetime="2026-10">2026.10</time> I received the <strong>National Scholarship</strong> (<span lang="zh-CN">国家奖学金</span>) at <strong>Renmin University of China</strong>.</li>
-  <li><time datetime="2026-08">2026.08</time> <em>Voyage Dallas Magazine</em> published a <strong><em>dedicated interview</em></strong> about <strong>CustomDance</strong>.</li>
-  <li><time datetime="2026-07">2026.07</time> <strong>OmniDance</strong> was selected for a <strong><em>Highlight Oral</em></strong> at ECCV 2026.</li>
+  <li><time datetime="2026-12">2026.12</time> <strong>InterCoach</strong> was conditionally accepted to <a href="https://ieeevr.org/2027/">IEEE VR 2027</a>.</li>
+  <li><time datetime="2026-11">2026.11</time> <strong><a href="https://arxiv.org/abs/2505.14222">MATHDance</a></strong> won the <strong><em>Best Paper Award</em></strong> at the <a href="https://huma2026.github.io/">ACM MM 2026 HUMA Workshop</a>.</li>
+  <li><time datetime="2026-10">2026.10</time> I received the <strong><a href="https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/201210/t20121022_143547.html">National Scholarship</a></strong> (<span lang="zh-CN">国家奖学金</span>) at <strong>Renmin University of China</strong>.</li>
+  <li><time datetime="2026-08">2026.08</time> <em>Voyage Dallas Magazine</em> published a <strong><em>dedicated interview</em></strong> about <strong><a href="https://xulongt.github.io/customdance-project-page/">CustomDance</a></strong>.</li>
+  <li><time datetime="2026-07">2026.07</time> <strong><a href="https://eccv.ecva.net/virtual/2026/poster/4238">OmniDance</a></strong> was selected for a <strong><em>Highlight Oral</em></strong> at ECCV 2026.</li>
 </ul>
 
 <details class="news-archive">
   <summary>More news</summary>
   <ul class="news-list">
-    <li><time datetime="2026-08">2026.08</time> <strong>MATHDance</strong> was accepted to the ACM MM 2026 HUMA Workshop.</li>
-    <li><time datetime="2026-07">2026.07</time> <strong>CustomDance</strong> was accepted to SIGGRAPH Asia 2026.</li>
-    <li><time datetime="2026-06">2026.06</time> <strong>FlowerDance</strong>, <strong>OmniDance</strong>, and <strong>StreamTalk</strong> were accepted to ECCV 2026.</li>
-    <li><time datetime="2026-05">2026.05</time> I started an internship (<span lang="zh-CN">青云计划</span>) in digital human generation at <strong>Tencent IEG</strong>.</li>
-    <li><time datetime="2026-04">2026.04</time> <strong>MACE-Dance</strong> was accepted to SIGGRAPH 2026.</li>
-    <li><time datetime="2026-03">2026.03</time> <strong>TokenDance</strong> was accepted to a CVPR 2026 workshop.</li>
-    <li><time datetime="2025-09">2025.09</time> I started an internship in human video generation at <strong>Amap, Alibaba</strong>.</li>
-    <li><time datetime="2025-09">2025.09</time> <strong>MEGADance</strong> was accepted to NeurIPS 2025.</li>
-    <li><time datetime="2025-07">2025.07</time> <strong>CoheDancers</strong> was accepted to ACM Multimedia 2025.</li>
-    <li><time datetime="2024-10">2024.10</time> I started an internship in human video understanding at <strong>Zhibaiyuan Tech</strong>.</li>
-    <li><time datetime="2024-04">2024.04</time> <strong>BeatDance</strong> was selected for an <strong><em>Oral</em></strong> at ICMR 2024.</li>
-    <li><time datetime="2024-04">2024.04</time> <strong>CoDancers</strong> and <strong>BeatDance</strong> were accepted to ICMR 2024.</li>
-    <li><time datetime="2022-10">2022.10</time> I started an internship in 3D digital humans at <strong>PSYCHE Tech</strong>.</li>
-    <li><time datetime="2022-09">2022.09</time> I began my PhD at <strong>Renmin University of China</strong>.</li>
-    <li><time datetime="2020-09">2020.09</time> I received the <strong>Gongneng Scholarship</strong> (<span lang="zh-CN">公能奖学金</span>) from <strong>Nankai University</strong>.</li>
-    <li><time datetime="2018-09">2018.09</time> I began my undergraduate studies at <strong>Nankai University</strong>.</li>
+    <li><time datetime="2026-08">2026.08</time> <strong><a href="https://arxiv.org/abs/2505.14222">MATHDance</a></strong> was accepted to the <a href="https://huma2026.github.io/">ACM MM 2026 HUMA Workshop</a>.</li>
+    <li><time datetime="2026-07">2026.07</time> <strong><a href="https://sa2026.conference-schedule.org/session/?sess=sess129">CustomDance</a></strong> was accepted to SIGGRAPH Asia 2026.</li>
+    <li><time datetime="2026-06">2026.06</time> <strong><a href="https://sun-happy-ykx.github.io/FlowerDance/">FlowerDance</a></strong>, <strong><a href="https://eccv.ecva.net/virtual/2026/poster/4238">OmniDance</a></strong>, and <strong><a href="https://xiangyuezhang.com/StreamTalk/">StreamTalk</a></strong> were accepted to ECCV 2026.</li>
+    <li><time datetime="2026-05">2026.05</time> I started an internship (<span lang="zh-CN">青云计划</span>) in digital human generation at <strong><a href="#internship-tencent">Tencent IEG</a></strong>.</li>
+    <li><time datetime="2026-04">2026.04</time> <strong><a href="https://s2026.conference-schedule.org/presentation/?id=papers_1219&amp;sess=sess152">MACE-Dance</a></strong> was accepted to SIGGRAPH 2026.</li>
+    <li><time datetime="2026-03">2026.03</time> <strong><a href="https://openaccess.thecvf.com/content/CVPR2026W/HuMoGen/papers/Yang_TokenDance_Token-to-Token_Music-to-Dance_Generation_with_Bidirectional_Mamba_CVPRW_2026_paper.pdf">TokenDance</a></strong> was accepted to a CVPR 2026 workshop.</li>
+    <li><time datetime="2025-09">2025.09</time> I started an internship in human video generation at <strong><a href="#internship-amap">Amap, Alibaba</a></strong>.</li>
+    <li><time datetime="2025-09">2025.09</time> <strong><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/102bd3c1076dfe98043b19340ac44e08-Abstract-Conference.html">MEGADance</a></strong> was accepted to NeurIPS 2025.</li>
+    <li><time datetime="2025-07">2025.07</time> <strong><a href="https://sun-happy-ykx.github.io/CoheDancers/">CoheDancers</a></strong> was accepted to ACM Multimedia 2025.</li>
+    <li><time datetime="2024-10">2024.10</time> I started an internship in human video understanding at <strong><a href="#internship-zhibaiyuan">Zhibaiyuan Tech</a></strong>.</li>
+    <li><time datetime="2024-04">2024.04</time> <strong><a href="https://www.icmr2024.org/files/ICMR2024_FullProgramv3.pdf#page=8">BeatDance</a></strong> was selected for an <strong><em>Oral</em></strong> at ICMR 2024.</li>
+    <li><time datetime="2024-04">2024.04</time> <strong><a href="https://github.com/XulongT/CoDancers">CoDancers</a></strong> and <strong><a href="https://github.com/XulongT/BeatDance">BeatDance</a></strong> were accepted to ICMR 2024.</li>
+    <li><time datetime="2022-10">2022.10</time> I started an internship in 3D digital humans at <strong><a href="https://github.com/psyai-net/EmoTalk_release">PSYCHE Tech</a></strong>.</li>
+    <li><time datetime="2022-09">2022.09</time> I began my PhD at <strong><a href="#education-renmin">Renmin University of China</a></strong>.</li>
+    <li><time datetime="2020-09">2020.09</time> I received the <strong><a href="https://xgb.nankai.edu.cn/News/content/id/867.html">Gongneng Scholarship</a></strong> (<span lang="zh-CN">公能奖学金</span>) from <strong>Nankai University</strong>.</li>
+    <li><time datetime="2018-09">2018.09</time> I began my undergraduate studies at <strong><a href="#education-nankai">Nankai University</a></strong>.</li>
   </ul>
 </details>
 
