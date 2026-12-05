@@ -86,7 +86,7 @@ Hello! I’m Kaixing Yang, you can call me Mark! I am a 5th-year PhD student at 
   <li><time datetime="2026-12">2026.12</time> <strong><a href="https://xulongt.github.io/intercoach-project-page/">InterCoach</a></strong> was conditionally accepted to <a href="https://ieeevr.org/2027/">IEEE VR 2027</a>.</li>
   <li><time datetime="2026-11">2026.11</time> <strong><a href="https://arxiv.org/abs/2505.14222">MATHDance</a></strong> won the <strong><em>Best Paper Award</em></strong> at the <a href="https://huma2026.github.io/">ACM MM 2026 HUMA Workshop</a>.</li>
   <li><time datetime="2026-10">2026.10</time> I received the <strong><a href="https://jkw.mof.gov.cn/gongzuodongtai/201210/t20121022_689054.htm" title="National Scholarship program information">National Scholarship</a></strong> (<span lang="zh-CN">国家奖学金</span>) at <strong><a href="https://www.ruc.edu.cn/">Renmin University of China</a></strong>.</li>
-  <li><time datetime="2026-08">2026.08</time> <em>Voyage Dallas Magazine</em> published a <strong><em>dedicated interview</em></strong> about <strong><a href="https://xulongt.github.io/customdance-project-page/">CustomDance</a></strong>. <a href="https://www.youtube.com/watch?v=AvwhaMOGJe8">Project video</a></li>
+  <li><time datetime="2026-08">2026.08</time> <em>Voyage Dallas Magazine</em> published a <strong><em>dedicated interview</em></strong> about <strong><a href="https://xulongt.github.io/customdance-project-page/">CustomDance</a></strong>.</li>
   <li><time datetime="2026-07">2026.07</time> <strong><a href="https://eccv.ecva.net/virtual/2026/poster/4238">OmniDance</a></strong> was selected for a <strong><em>Highlight Oral</em></strong> at <a href="https://eccv.ecva.net/Conferences/2026">ECCV 2026</a>.</li>
 </ul>
 
