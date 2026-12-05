@@ -342,15 +342,26 @@
   padding: 0;
   list-style: none;
 
+  > li {
+    display: grid;
+    grid-template-columns: max-content 1.25em minmax(0, 1fr);
+    column-gap: 0.45em;
+    align-items: baseline;
+  }
+
   li + li {
     margin-top: 0.35rem;
   }
 
   time {
-    display: inline-block;
-    margin-right: 0.5rem;
     color: $darker-gray;
     font-variant-numeric: tabular-nums;
+  }
+
+  .news-icon {
+    text-align: center;
+    font-size: 0.9em;
+    font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
   }
 }
 
