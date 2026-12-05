@@ -145,6 +145,13 @@
   }
 }
 
+.author__description {
+  margin-bottom: 1em;
+  white-space: normal;
+  font-style: italic;
+  font-weight: 700;
+}
+
 .author__urls-wrapper {
   position: relative;
   display: table-cell;
