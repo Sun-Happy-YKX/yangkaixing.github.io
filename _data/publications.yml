@@ -111,9 +111,10 @@
   category: "3D Avatar"
   other: true
   authors: "Ziyue Yang, <strong>Kaixing Yang</strong>, Xulong Tang"
-  venue: "CVPR Workshop"
+  venue: "Human Motion Generation (HuMoGen) Workshop, CVPR"
   year: 2026
-  paper_url: "https://openaccess.thecvf.com/content/CVPR2026W/HuMoGen/papers/Yang_TokenDance_Token-to-Token_Music-to-Dance_Generation_with_Bidirectional_Mamba_CVPRW_2026_paper.pdf"
+  venue_url: "https://humogen.github.io/"
+  paper_url: "https://openaccess.thecvf.com/content/CVPR2026W/HuMoGen/html/Yang_TokenDance_Token-to-Token_Music-to-Dance_Generation_with_Bidirectional_Mamba_CVPRW_2026_paper.html"
 
 - title: "PersonaGesture: Single-Reference Co-Speech Gesture Personalization for Unseen Speakers"
   category: "3D Avatar"
@@ -205,6 +206,7 @@
   status: "Conditionally Accepted"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   showcase: "intercoach"
+  project_url: "https://xulongt.github.io/intercoach-project-page/"
 
 - title: "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control"
   category: "HCI"
