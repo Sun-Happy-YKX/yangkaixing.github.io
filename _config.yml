@@ -25,6 +25,7 @@ author:
   avatar           : "images/profile.png"
   bio              : 
   location         : "Shenzhen, China"
+  cv               : "/assets/kaixing-yang-cv.pdf"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=GDJJRiUAAAAJ&hl=zh-CN&oi=ao"

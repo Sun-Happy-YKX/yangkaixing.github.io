@@ -260,9 +260,16 @@
   }
 }
 
-.author__urls.social-icons i,
-.author__urls_sm i {
-  color: inherit;
+.author__urls.social-icons,
+.author__urls_sm {
+  .fa-envelope { color: #50628b; }
+  .fa-phone { color: #297568; }
+  .fa-map-marker { color: #ad503d; }
+  .fa-file-pdf { color: #ad4039; }
+  .fa-graduation-cap { color: #4285f4; }
+  .fa-linkedin { color: #0a66c2; }
+  .fa-github { color: #24292f; }
+  .ai-orcid-square { color: #71870f; }
 }
 
 .author__urls_sm{
