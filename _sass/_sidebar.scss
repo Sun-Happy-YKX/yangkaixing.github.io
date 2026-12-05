@@ -272,6 +272,23 @@
   .ai-orcid-square { color: #71870f; }
 }
 
+.author__urls .author__cv-links,
+.author__urls_sm .author__cv-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  padding: 2px 0;
+  font-size: $type-size-5;
+  white-space: nowrap;
+
+  a {
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    color: $link-color;
+  }
+}
+
 .author__urls_sm{
   padding: .25em;
   font-size: 1.75em;

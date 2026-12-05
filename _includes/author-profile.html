@@ -34,6 +34,9 @@
       {% if author.location %}
         <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.location }}</li>
       {% endif %}
+      {% if author.cv and author.cv_en %}
+        <li>{% include author-cv-links.html %}</li>
+      {% endif %}
       {% if author.keybase %}
         <li><a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i> Keybase</a></li>
       {% endif %}
@@ -121,9 +124,6 @@
       {% if author.wikipedia %}
         <li><a href="https://en.wikipedia.org/wiki/User:{{ author.wikipedia }}"><i class="fab fa-fw fa-wikipedia-w" aria-hidden="true"></i> Wikipedia</a></li>
       {% endif %}
-      {% if author.cv %}
-        <li><a href="{{ author.cv | relative_url }}" download="Kaixing-Yang-CV.pdf"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i> CV</a></li>
-      {% endif %}
     </ul>
       <div class="author__urls_sm">
       {% if author.uri %}
@@ -134,6 +134,9 @@
       {% endif %}
       {% if author.phone %}
         <a href="tel:{{ author.phone | remove: ' ' | escape }}" aria-label="Call {{ author.phone | escape }}"><i class="fas fa-fw fa-phone" aria-hidden="true"></i></a>
+      {% endif %}
+      {% if author.cv and author.cv_en %}
+        {% include author-cv-links.html %}
       {% endif %}
       {% if author.keybase %}
         <a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i></a>
@@ -221,9 +224,6 @@
       {% endif %}
       {% if author.wikipedia %}
         <a href="https://en.wikipedia.org/wiki/User:{{ author.wikipedia }}"><i class="fab fa-fw fa-wikipedia-w" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.cv %}
-        <a href="{{ author.cv | relative_url }}" download="Kaixing-Yang-CV.pdf" aria-label="CV"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i></a>
       {% endif %}
     </div>
   </div>

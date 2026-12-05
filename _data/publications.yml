@@ -194,6 +194,8 @@
   status: "Under Review"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   showcase: "r3coach"
+  project_url: "https://xulongt.github.io/r3coach-project-page/"
+  code_url: "https://github.com/XulongT/R3Coach"
 
 - title: "InterCoach: A Learner-Responsive XR System for Interactive Motor-Skill Training through Construction, Practice, and Correction Agents"
   category: "HCI"
