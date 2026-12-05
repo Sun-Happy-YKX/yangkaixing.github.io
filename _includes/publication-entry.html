@@ -72,7 +72,7 @@
   {% if publication.other %}{% assign paper_link = nil %}{% endif %}
   {% if publication.other or paper_link or publication.project_url or publication.code_url or publication.repository_url or publication.demo_url %}
     <div class="publication-links">
-      {% if publication.other %}<span class="publication-other-venue">{% if publication.venue_url %}<a href="{{ publication.venue_url | escape }}" target="_blank" rel="noopener">{{ venue }}</a>{% else %}{{ venue }}{% endif %}</span>{% endif %}
+      {% if publication.other %}<span class="publication-other-venue">{{ venue }}</span>{% endif %}
       {% if paper_link %}<a href="{{ paper_link }}" target="_blank" rel="noopener">Paper</a>{% endif %}
       {% if publication.project_url %}<a href="{{ publication.project_url }}" target="_blank" rel="noopener">Project Page</a>{% endif %}
       {% if publication.code_url %}<a href="{{ publication.code_url }}" target="_blank" rel="noopener">Code</a>{% endif %}
