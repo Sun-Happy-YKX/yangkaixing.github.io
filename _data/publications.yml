@@ -7,6 +7,13 @@
   venue: "TPAMI"
   status: "Under Review"
   showcase: "flashmotion"
+  showcase_caption:
+    preview_ratio: "2 / 1"
+    crop_bottom: true
+    text: "3D motion for real-time applications"
+    cues:
+      - time: 8
+        text: "One architecture supports 3 tasks"
   paper_url: "https://arxiv.org/abs/2611.13626"
   project_url: "https://sun-happy-ykx.github.io/FlashMotion-Project/"
   code_url: "https://github.com/Sun-Happy-YKX/FlashMotion-release"
@@ -73,7 +80,7 @@
   showcase: "megadance"
   showcase_caption:
     icon: "music"
-    text: "Genre control · 4 dances from 1 Chinese-style track"
+    text: "Same track · 4 dance genres"
   paper_url: "https://proceedings.neurips.cc/paper_files/paper/2025/file/102bd3c1076dfe98043b19340ac44e08-Paper-Conference.pdf"
   project_url: "https://sun-happy-ykx.github.io/MEGADance/"
   code_url: "https://github.com/XulongT/MEGADance"

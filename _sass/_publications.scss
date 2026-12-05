@@ -183,6 +183,12 @@
     object-position: center top;
   }
 
+  .publication-preview--crop-bottom img,
+  .publication-preview--crop-bottom .publication-showcase {
+    bottom: auto;
+    height: auto;
+  }
+
   .publication-showcase {
     background: #fff;
     visibility: hidden;
