@@ -215,6 +215,15 @@
     white-space: pre-line;
   }
 
+  .publication-showcase-caption--labeled {
+    gap: 0.28rem;
+    font-size: 0.76rem;
+  }
+
+  .publication-caption-label {
+    white-space: nowrap;
+  }
+
   .publication-caption-icon {
     flex: none;
     color: #275b9d;

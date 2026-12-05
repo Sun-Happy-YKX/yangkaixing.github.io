@@ -28,14 +28,14 @@
       {% if author.email %}
         <li><a href="mailto:{{ author.email | escape }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> {{ author.email | escape }}</a></li>
       {% endif %}
+      {% if author.cv and author.cv_en %}
+        <li>{% include author-cv-links.html %}</li>
+      {% endif %}
       {% if author.phone %}
         <li><a href="tel:{{ author.phone | remove: ' ' | escape }}"><i class="fas fa-fw fa-phone" aria-hidden="true"></i> {{ author.phone | escape }}</a></li>
       {% endif %}
       {% if author.location %}
         <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.location }}</li>
-      {% endif %}
-      {% if author.cv and author.cv_en %}
-        <li>{% include author-cv-links.html %}</li>
       {% endif %}
       {% if author.keybase %}
         <li><a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i> Keybase</a></li>
@@ -132,11 +132,11 @@
       {% if author.email %}
         <a href="mailto:{{ author.email | escape }}" aria-label="Email {{ author.email | escape }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
       {% endif %}
-      {% if author.phone %}
-        <a href="tel:{{ author.phone | remove: ' ' | escape }}" aria-label="Call {{ author.phone | escape }}"><i class="fas fa-fw fa-phone" aria-hidden="true"></i></a>
-      {% endif %}
       {% if author.cv and author.cv_en %}
         {% include author-cv-links.html %}
+      {% endif %}
+      {% if author.phone %}
+        <a href="tel:{{ author.phone | remove: ' ' | escape }}" aria-label="Call {{ author.phone | escape }}"><i class="fas fa-fw fa-phone" aria-hidden="true"></i></a>
       {% endif %}
       {% if author.keybase %}
         <a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i></a>

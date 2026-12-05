@@ -43,7 +43,8 @@
             {% endif %}
           </div>
           {% if showcase_caption %}
-            <p class="publication-showcase-caption">
+            <p class="publication-showcase-caption{% if showcase_caption.label %} publication-showcase-caption--labeled{% endif %}">
+              {% if showcase_caption.label %}<span class="publication-caption-label">{{ showcase_caption.label | escape }}</span>{% endif %}
               {% case showcase_caption.icon %}
                 {% when 'music' %}<span class="publication-caption-icon publication-music-note" aria-hidden="true">♪</span>
                 {% when 'speech' %}<i class="publication-caption-icon fas fa-volume-up" aria-hidden="true"></i>
