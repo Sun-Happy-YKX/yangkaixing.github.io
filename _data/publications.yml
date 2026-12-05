@@ -47,7 +47,6 @@
       - { time: 7.833, text: "and professional books" }
       - { time: 9.458, text: "these books can give me the motivation" }
       - { time: 11.666, text: "to be healthier and energetic" }
-  demo_url: "https://www.youtube.com/watch?v=tKV3lWD6MDI&t=12s"
   paper_url: "https://arxiv.org/abs/2608.01643"
   project_url: "https://xiangyuezhang.com/StreamTalk/"
   code_url: "https://github.com/Xiangyue-Zhang/StreamTalk"
