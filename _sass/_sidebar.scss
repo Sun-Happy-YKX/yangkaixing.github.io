@@ -253,6 +253,11 @@
   }
 }
 
+.author__urls.social-icons i,
+.author__urls_sm i {
+  color: inherit;
+}
+
 .author__urls_sm{
   padding: .25em;
   font-size: 1.75em;
