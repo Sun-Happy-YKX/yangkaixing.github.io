@@ -21,9 +21,6 @@
 - title: "StreamMotusIEG: Streaming Text-to-Motion Generation with Interactivity, Expressiveness, and Granularity"
   category: "3D Avatar"
   authors: "<strong>Kaixing Yang</strong>, Mingshuang Luo, Ronghui Li, Xiangyue Zhang, Xulong Tang, Xukun Zhou, Zijiao Zeng"
-  venue: "SIGGRAPH"
-  year: 2027
-  status: "Under Review"
   showcase: "streammotusieg"
   showcase_caption:
     icon: "speech"
@@ -186,9 +183,6 @@
 - title: "EmBoDi: Embodied Director for Immersive XR Production"
   category: "HCI"
   authors: "Xulong Tang, <strong>Kaixing Yang<sup>*</sup></strong>, Xiaohu Guo, Prabhakaran Balakrishnan, Rawan Alghofaili"
-  venue: "SIGGRAPH"
-  year: 2027
-  status: "Under Review"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   image_alt: "EmBoDi mixed reality scene authoring demo"
   showcase: "embodi"
