@@ -26,7 +26,7 @@
         {% endif %}
         <div class="publication-figure">
           <div class="publication-figure-header">
-            {% if venue != blank %}<p class="publication-badge">{{ venue }}</p>{% endif %}
+            {% if publication.venue %}<p class="publication-badge">{{ venue }}</p>{% endif %}
             {% if publication.showcase %}
               <button type="button" class="publication-video-play" data-showcase-play aria-label="Play showcase"
                 title="Play showcase" hidden><span aria-hidden="true"></span></button>
@@ -55,7 +55,7 @@
           {% endif %}
         </div>
       {% else %}
-        {% if venue != blank %}<p class="publication-badge">{{ venue }}</p>{% endif %}
+        {% if publication.venue %}<p class="publication-badge">{{ venue }}</p>{% endif %}
       {% endif %}
     </div>
 
@@ -74,7 +74,7 @@
   {% if publication.other %}{% assign paper_link = nil %}{% endif %}
   {% if publication.other or paper_link or publication.project_url or publication.code_url or publication.repository_url or publication.demo_url %}
     <div class="publication-links">
-      {% if publication.other and venue != blank %}<span class="publication-other-venue">{{ venue }}</span>{% endif %}
+      {% if publication.other and publication.venue %}<span class="publication-other-venue">{{ venue }}</span>{% endif %}
       {% if paper_link %}
         <a class="publication-link publication-link--paper" href="{{ paper_link | escape }}" target="_blank" rel="noopener">
           <i class="fas fa-fw fa-file-alt" aria-hidden="true"></i> Paper
