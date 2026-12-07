@@ -193,6 +193,7 @@
   image_alt: "EmBoDi mixed reality scene authoring demo"
   showcase: "embodi"
   showcase_caption:
+    icon: "video"
     text: "Multi-agent in-situ directing in mixed reality"
   project_url: "https://dearbobby9.github.io/projects/embodi/"
   code_url: "https://github.com/XulongT/EmboDi"
@@ -205,6 +206,7 @@
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   showcase: "r3coach"
   showcase_caption:
+    icon: "video"
     text: "Multi-agent in-situ fitness training"
   project_url: "https://xulongt.github.io/r3coach-project-page/"
   code_url: "https://github.com/XulongT/R3Coach"
@@ -218,6 +220,7 @@
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   showcase: "intercoach"
   showcase_caption:
+    icon: "video"
     text: "Multi-agent interactive motor skill training"
   project_url: "https://xulongt.github.io/intercoach-project-page/"
 
@@ -228,6 +231,7 @@
   year: 2026
   showcase: "customdance"
   showcase_caption:
+    icon: "video"
     text: "Human-in-the-loop RAG for customized choreography"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   paper_url: "https://arxiv.org/abs/2608.06722"

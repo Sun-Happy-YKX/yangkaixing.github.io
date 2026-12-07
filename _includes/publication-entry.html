@@ -47,6 +47,7 @@
               {% case showcase_caption.icon %}
                 {% when 'music' %}<span class="publication-caption-icon publication-music-note" aria-hidden="true">♪</span>
                 {% when 'speech' %}<i class="publication-caption-icon fas fa-volume-up" aria-hidden="true"></i>
+                {% when 'video' %}<i class="publication-caption-icon fas fa-video" aria-hidden="true"></i>
               {% endcase %}
               <span class="publication-caption-text"{% if showcase_caption.cues %} data-showcase-cues="{{ showcase_caption.cues | jsonify | escape }}"{% endif %}>{{ showcase_caption.text | escape }}</span>
               {% if showcase_caption.label %}<span class="publication-caption-label">· {{ showcase_caption.label | escape }}</span>{% endif %}
