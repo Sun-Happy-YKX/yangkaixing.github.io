@@ -232,7 +232,7 @@
   showcase: "customdance"
   showcase_caption:
     icon: "video"
-    text: "Human-in-the-loop RAG for customized choreography"
+    text: "Human-in-the-loop RAG for custom choreography"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   paper_url: "https://arxiv.org/abs/2608.06722"
   project_url: "https://xulongt.github.io/customdance-project-page/"
