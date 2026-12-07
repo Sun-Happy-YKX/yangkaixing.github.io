@@ -3,12 +3,12 @@
     "short_name": "Kaixing Yang",
     "icons": [
        {
-          "src": "android-chrome-192x192.png?v=ky",
+          "src": "android-chrome-192x192.png?v=kaixing-cobalt",
           "sizes": "192x192",
           "type": "image/png"
        },
        {
-          "src": "android-chrome-512x512.png?v=ky",
+          "src": "android-chrome-512x512.png?v=kaixing-cobalt",
         "sizes": "512x512",
         "type": "image/png"
         }
