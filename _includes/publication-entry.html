@@ -74,11 +74,31 @@
   {% if publication.other or paper_link or publication.project_url or publication.code_url or publication.repository_url or publication.demo_url %}
     <div class="publication-links">
       {% if publication.other %}<span class="publication-other-venue">{{ venue }}</span>{% endif %}
-      {% if paper_link %}<a href="{{ paper_link }}" target="_blank" rel="noopener">Paper</a>{% endif %}
-      {% if publication.project_url %}<a href="{{ publication.project_url }}" target="_blank" rel="noopener">Project Page</a>{% endif %}
-      {% if publication.code_url %}<a href="{{ publication.code_url }}" target="_blank" rel="noopener">Code</a>{% endif %}
-      {% if publication.repository_url %}<a href="{{ publication.repository_url }}" target="_blank" rel="noopener">Repository</a>{% endif %}
-      {% if publication.demo_url %}<a href="{{ publication.demo_url | escape }}" target="_blank" rel="noopener">Official Demo</a>{% endif %}
+      {% if paper_link %}
+        <a class="publication-link publication-link--paper" href="{{ paper_link | escape }}" target="_blank" rel="noopener">
+          <i class="fas fa-fw fa-file-alt" aria-hidden="true"></i> Paper
+        </a>
+      {% endif %}
+      {% if publication.project_url %}
+        <a class="publication-link publication-link--project" href="{{ publication.project_url | escape }}" target="_blank" rel="noopener">
+          <i class="fas fa-fw fa-globe" aria-hidden="true"></i> Project Page
+        </a>
+      {% endif %}
+      {% if publication.code_url %}
+        <a class="publication-link" href="{{ publication.code_url | escape }}" target="_blank" rel="noopener">
+          <i class="fab fa-fw fa-github" aria-hidden="true"></i> Code
+        </a>
+      {% endif %}
+      {% if publication.repository_url %}
+        <a class="publication-link" href="{{ publication.repository_url | escape }}" target="_blank" rel="noopener">
+          <i class="fas fa-fw fa-code" aria-hidden="true"></i> Repository
+        </a>
+      {% endif %}
+      {% if publication.demo_url %}
+        <a class="publication-link" href="{{ publication.demo_url | escape }}" target="_blank" rel="noopener">
+          <i class="fas fa-fw fa-play-circle" aria-hidden="true"></i> Official Demo
+        </a>
+      {% endif %}
     </div>
   {% endif %}
 

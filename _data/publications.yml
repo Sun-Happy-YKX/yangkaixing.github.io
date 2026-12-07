@@ -192,6 +192,8 @@
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   image_alt: "EmBoDi mixed reality scene authoring demo"
   showcase: "embodi"
+  showcase_caption:
+    text: "Multi-agent in-situ directing in mixed reality"
   project_url: "https://dearbobby9.github.io/projects/embodi/"
   code_url: "https://github.com/XulongT/EmboDi"
 
@@ -202,6 +204,8 @@
   status: "Under Review"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   showcase: "r3coach"
+  showcase_caption:
+    text: "Multi-agent in-situ fitness training"
   project_url: "https://xulongt.github.io/r3coach-project-page/"
   code_url: "https://github.com/XulongT/R3Coach"
 
@@ -213,6 +217,8 @@
   status: "Conditionally Accepted"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   showcase: "intercoach"
+  showcase_caption:
+    text: "Multi-agent interactive motor skill training"
   project_url: "https://xulongt.github.io/intercoach-project-page/"
 
 - title: "CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control"
@@ -221,6 +227,8 @@
   venue: "SIGGRAPH Asia"
   year: 2026
   showcase: "customdance"
+  showcase_caption:
+    text: "Human-in-the-loop RAG for customized choreography"
   note: "<sup>*</sup> Project Leader &amp; Co-First Author."
   paper_url: "https://arxiv.org/abs/2608.06722"
   project_url: "https://xulongt.github.io/customdance-project-page/"
