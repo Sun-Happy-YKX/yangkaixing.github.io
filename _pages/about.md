@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 # 🐲 About Kaixing
-Hello! I’m Kaixing Yang, you can call me Mark! I am a 5th-year PhD student at Renmin University of China (RUC). My research interests include 3D Motion Generation, Video Generation, and Human-Computer Interaction. My research is primarily supervised by **Professor** [**Jun He**](http://info.ruc.edu.cn/jsky/rtjs/d696a551fefc4b0ab6f90e02b01f3529.htm) from Renmin University of China and **Professor** [**Hongyan Liu**](https://www.sem.tsinghua.edu.cn/info/1189/32080.htm) from Tsinghua University. I’m currently part of Tencent IEG’s Motus team, led by [**Zijiao Zeng**](https://dblp.org/pid/344/1952.html). If you’d like to discuss my research or exchange ideas, don’t hesitate to reach out.
+Hello! I’m Kaixing Yang, you can call me Mark! I am a 5th-year PhD student at Renmin University of China (RUC). My research interests include 3D Motion Generation, Video Generation, and Human-Computer Interaction. My research is primarily supervised by **Professor** [**Jun He**](http://info.ruc.edu.cn/jsky/rtjs/d696a551fefc4b0ab6f90e02b01f3529.htm) from Renmin University of China and **Professor** [**Hongyan Liu**](https://www.sem.tsinghua.edu.cn/info/1189/32080.htm) from Tsinghua University. I’m currently part of Tencent IEG’s Motus team, led by [**Zijiao Zeng**](https://dblp.org/pid/344/1952.html). If you’d like to discuss my research or exchange ideas, don’t hesitate to reach out! 👋 😊
 
 <span class='anchor' id='education'></span>
 # 📖 Education
